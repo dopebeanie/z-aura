@@ -18,40 +18,63 @@
 > **Не VPN.** Z-Aura не скрывает IP, не добавляет VPN-шифрование и не гарантирует анонимность или доступность сайтов.
 > **Not a VPN.** Z-Aura does not hide your IP, add VPN encryption or guarantee anonymity or connectivity.
 
-## Z-Aura 0.4.0 · hot-fix release build / релизная сборка hot-fix
+## Z-Aura 0.4.0 · новый релиз / what's new
 
-Новый отдельный runtime **zapret2 / winws2** с 24 профилями Flowseal 2.0.0 работает
-рядом с сохранёнными 22 стратегиями zapret 1 / winws. Сборка включает 12 тем,
-16 цветовых акцентов, компактные подтабы, FAQ и диагностику Windows. Hot-fix
-исправляет обрезку Telegram-кнопки, добавляет логотип в меню трея и синхронизирует
-акцент кнопок с выбранной темой. Подробности — в [заметке hot-fix](docs/UPDATE-0.4.0-HOTFIX.md).
+**Новый движок и профили.** Отдельный runtime **zapret2 / winws2** включает 24 профиля
+Flowseal 2.0.0 и работает рядом с сохранёнными 22 стратегиями `winws`; наборы ресурсов
+и конфигурации движков разделены.
 
-**PUBG / BattlEye:** приложение не модифицирует anti-cheat. При обнаруженной игре
-несовместимый режим перехвата WinDivert блокируется; доступен отдельный игровой
-режим ByeDPI SOCKS5. Это ограничение дизайна, а не подтверждение реальной
-совместимости: PUBG/BattlEye на игровой системе не запускались.
+**Интерфейс и доступность.** Добавлены 12 тем и 16 независимых цветовых акцентов,
+компактная панель управления с подтабами и FAQ. Подтабы сохраняются при перерисовке;
+есть режимы уменьшения движения и прозрачности, а также высокий контраст. Обновлены трей
+и интерактивный мини-оверлей.
 
-**Discord RPC всегда включена** и не имеет пользовательского выключателя.
-Отображаемые профиль, состояние и счётчики могут быть видны в Discord. Скорость
-адаптеров — общий счётчик интерфейсов, не трафик отдельного приложения или сайта.
+**Диагностика Windows.** Проверяются BFE, TCP timestamps и конфликты служб/драйверов.
+Предлагаемые системные изменения выполняются только после согласия; предусмотрены
+журналирование действий и ограниченный откат.
+
+**Движки и Telegram Proxy.** `winws`, GoodbyeDPI, ByeDPI и sing-box остаются отдельными
+вариантами запуска. Telegram Proxy (tg-ws-proxy) управляется независимо от основного
+движка, в изолированном runtime.
+
+**Игровые ограничения.** Приложение не модифицирует PUBG/BattlEye. При обнаружении игры
+блокируется несовместимый режим WinDivert; отдельно доступен ByeDPI SOCKS5. Реальная
+совместимость с игрой не проверялась.
+
+**Discord Rich Presence всегда включена** и может показывать профиль, состояние и
+счётчики; пользовательского переключателя нет. Скорость адаптеров — общий трафик
+сетевых интерфейсов, а не отдельного приложения или сайта.
+
+**Hot-fix 0.4.0:** подпись кнопки Telegram не переносится на вторую строку; в меню трея
+показывается встроенный PNG-логотип; кнопки, переключатели и индикаторы сразу применяют
+выбранный цветовой акцент. Подробнее — в [заметке hot-fix](docs/UPDATE-0.4.0-HOTFIX.md).
+
+**English:** 0.4.0 adds a separate Flowseal 2.0.0 zapret2/winws2 runtime with 24 profiles,
+while retaining 22 legacy `winws` strategies and keeping engine resources separate. The UI
+adds 12 themes, 16 independent accents, a compact control center with persistent subtabs,
+FAQ, accessibility modes, and updated tray/interactive mini-overlay. Windows readiness
+checks cover BFE, TCP timestamps, and service/driver conflicts; suggested changes require
+consent and include logging and bounded rollback. GoodbyeDPI, ByeDPI, sing-box, and the
+isolated Telegram Proxy remain independently managed. PUBG/BattlEye is not modified;
+detected games block incompatible WinDivert mode, with a separate ByeDPI SOCKS5 option
+(real-game compatibility is untested). Discord Rich Presence is always on, with no app
+toggle; adapter rates are interface-wide. The hot-fix also polishes the Telegram button,
+tray logo, and live accent updates.
+
+**Проверки:** 82 Node-теста, 2 287 self-test assertions и 334 GUI smoke-проверки;
+158 скриншотов, записей FAILED нет. Это проверки с локальными фикстурами, не live-приёмка.
+Работа на чистой Windows, elevated WinDivert/TUN и служба, реальные Discord/Telegram,
+видео/voice, PUBG/BattlEye и доступность у конкретного провайдера требуют отдельных испытаний.
 
 **Статус:** [GitHub Release v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0)
 опубликован; [Z-Aura.exe](https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.0/Z-Aura.exe)
 и SHA-256 доступны на странице релиза. Этот репозиторий содержит публичные материалы,
 но не исходный код приложения. Telegram-пост подготовлен, публикация в канале не выполнялась.
-Clean Windows, elevated WinDivert/TUN, реальные настройки Windows, Discord/Telegram-соединения,
-видео/voice и BattlEye требуют отдельных испытаний.
+Z-Aura — не VPN: не скрывает IP и не гарантирует анонимность или доступность сайтов.
 
-**English:** the published 0.4.0 hot-fix release adds a separate 24-profile Flowseal 2.0.0
-zapret2/winws2 runtime alongside the retained 22 legacy winws strategies, 12 themes,
-16 accents, Windows readiness diagnostics, FAQ and compact subtabs. The hot-fix
-corrects the Telegram sidebar button, uses the project PNG in the tray menu, and
-updates button colors with the selected accent. PUBG/BattlEye
-compatibility is not live-tested; the app does not modify anti-cheat and blocks an
-incompatible WinDivert mode while the game is detected. Presence is always on;
-adapter rates are interface-wide, not per-app/site. The GitHub Release is public; this
-repository intentionally excludes application source code. The Telegram announcement
-is a draft and has not been posted. Clean-machine/live acceptance remains separate.
+**English:** the GitHub Release is public; this repository contains release materials, not
+application source code. The Telegram announcement is a draft and has not been posted.
+Clean-machine and live-network acceptance remain separate from the local fixture tests.
 
 ## Новое в Z-Aura 0.3.2 · история / Previous update
 
