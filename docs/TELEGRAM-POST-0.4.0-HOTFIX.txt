@@ -1,20 +1,28 @@
-Z-Aura 0.4.0 hot-fix — new release
+💜| Z-Aura 0.4.0 — хотфикс: аккуратнее интерфейс, логотип и акценты:
 
-Z-Aura 0.4.0 hot-fix is now available for Windows x64.
+Релиз Z-Aura 0.4.0 для Windows x64 уже доступен на GitHub. Исправлены детали Telegram-кнопки и меню трея, а основные элементы интерфейса обновляют оформление сразу при смене цветового акцента.
 
-What is new:
+Changelog:
+• Кнопка Telegram-канала больше не переносит подпись; она сокращается только при нехватке ширины.
+• В заголовке меню трея используется встроенный PNG-логотип Z-Aura.
+• Кнопки, переключатели и индикаторы обновляют градиент и обводку при смене акцента.
+• В Z-Aura 0.4.0 доступны 24 отдельных профиля zapret2/winws2 рядом с 22 стратегиями winws, 12 тем, 16 акцентов, диагностика Windows, FAQ, обновлённые трей и мини-оверлей.
 
-• Telegram channel button keeps its label on one line and trims only when space is insufficient.
+Пожертвования: СберБанк
+2202 2085 9236 5168
+Добровольный перевод в вашем банковском приложении. Сверьте получателя и реквизиты; Z-Aura не запрашивает CVV, PIN или коды подтверждения.
+В RU — «Пожертвования», в ENG — «Donate». Все функции бесплатны.
 
-• Tray menu header now uses the embedded Z-Aura PNG logo.
+🧪 Проверки и ограничения:
+Локально прошли 82 Node-теста, 2 287 self-test assertions и 334 GUI smoke-проверки; сохранено 158 скриншотов, записей FAILED нет. Тесты использовали локальные фикстуры: реальные сетевые подключения, движки и службы не запускались. PUBG/BattlEye, чистая Windows, elevated WinDivert/TUN, живые Discord/Telegram-соединения и доступность у конкретного провайдера требуют отдельной проверки. Z-Aura не изменяет anti-cheat и не является VPN; не отключайте защиту Windows.
 
-• Primary buttons, toggles and indicators update their gradient and outline when the accent changes.
+GitHub: https://github.com/dopebeanie/Z-Aura
+Релиз 0.4.0: https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0
+Сайт: https://dopebeanie.github.io/z-aura/
+Наш канал: https://t.me/zaurafork
+Политика пользования: https://dopebeanie.github.io/z-aura-confidentiality-policy
 
-• Version 0.4.0 includes 24 separate zapret2/winws2 profiles alongside 22 retained winws strategies, 12 themes, 16 accents, Windows diagnostics, FAQ, and updated tray and mini-overlay.
+Ваш поток. Ваши правила.
+@dopebeanie / TC Studio
 
-Verification: 82 Node tests, 2287 self-test assertions and 334 GUI smoke checks passed locally; 158 screenshots were saved.
-
-Important: Z-Aura is not a VPN and does not hide your IP. PUBG/BattlEye, clean Windows, elevated WinDivert/TUN, live Discord/Telegram connections and ISP reachability require separate live testing. The app does not modify anti-cheat. Do not disable Windows security.
-
-Download: https://github.com/dopebeanie/Z-Aura/releases
-News: https://t.me/zaurafork
+#ZAura #Changelog #Update #Windows
