@@ -358,13 +358,13 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <span class="eyebrow reveal">
       <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m6.08 9.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83l-3.5-1.59"/></svg>
-      Z-Aura 0.3.2 · тестовый кандидат
+      Z-Aura 0.4.0 · hot-fix release
     </span>
     <h1 class="reveal">Полный контроль над <span class="grad">zapret</span> — без единого bat-файла</h1>
     <p class="lead reveal">
-      Z-Aura — нативный Windows-интерфейс для zapret-discord-youtube 1.10.4.
-      Выбирайте стратегии обхода DPI, управляйте списками доменов и профилими
-      в несколько кликов. Один EXE — и всё уже внутри.
+      Z-Aura — нативный Windows-интерфейс для двух раздельных runtime: legacy zapret/winws
+      и zapret2/winws2. Выбирайте профиль, редактируйте списки и настраивайте приложение.
+      Проверка совместимости PUBG/BattlEye на реальной игровой системе не проводилась.
     </p>
     <div class="hero-cta reveal">
       <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" title="Скачать Z-Aura.exe из последнего опубликованного GitHub Release">
@@ -386,10 +386,10 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
       </span>
       <div>
-        <div class="st-title">Z-Aura 0.3.2 · Comfort</div>
-        <div class="st-sub">Кликабельный оверлей · сохранённый вход Discord · RU / ENG</div>
+        <div class="st-title">Z-Aura 0.4.0 · release build</div>
+        <div class="st-sub">zapret2 · темы и акценты · диагностика Windows · RU / ENG</div>
       </div>
-      <span class="mini-pill">0.3.2 · candidate</span>
+      <span class="mini-pill">0.4.0 · release</span>
     </div>
   </div>
 </section>
@@ -400,31 +400,31 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="section-head reveal">
       <span class="eyebrow">Возможности</span>
       <h2 style="margin-top:18px">Всё, что раньше был сценарий — теперь клик</h2>
-      <p>Пакетный движок upstream остался нетронутым. Новое в тестовом кандидате: независимый Telegram Proxy и Presence с Alt + Zapret + Proxy. Анонсы — в нашем Telegram-канале.</p>
+      <p>Релиз 0.4.0 доступен в GitHub Releases. Он сохраняет 22 профиля winws и добавляет отдельный zapret2 runtime, новые темы и диагностику. Кнопка загрузки ведёт к последнему публичному релизу, который может быть другой версии.</p>
     </div>
     <div class="grid">
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></span>
         <h3>Обновления самого Z-Aura</h3>
         <p>Проверка стабильной версии на GitHub, добровольная автозагрузка и проверка SHA-256. Установка — после подтверждения перезапуска, с резервным EXE. Runtime Flowseal не обновляется.</p>
-        <span class="tag">0.3.2 · тестовый кандидат</span>
+        <span class="tag">0.4.0 · hot-fix release</span>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="m3 11 18-8-4 18-6-6-4 3 1-5Z"/></svg></span>
         <h3>Telegram Proxy внутри</h3>
         <p>Независимые ON/OFF, перезапуск, конфиг, порт, uptime и журнал. Python и зависимости включены в EXE. Статус On подтверждает локальный слушатель, не гарантирует соединение Telegram.</p>
-        <span class="tag">новое · тестовый кандидат</span>
+        <span class="tag">новое · hot-fix</span>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>
-        <h3>Обновлённая Presence</h3>
-        <p>Alt, Zapret On/Off и Proxy On/Off в Discord, таймер на время работы приложения и автоматическое переподключение. Кнопка Telegram-канала рядом с необязательной «Мой Alt».</p>
+        <h3>Discord Rich Presence</h3>
+        <p>Активность и поля включены постоянно без переключателя в приложении. Показываются профиль, состояние, счётчики и доступная скорость адаптеров; общий трафик интерфейсов не является статистикой конкретной игры или сайта.</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg></span>
-        <h3>22 встроенные стратегии</h3>
-        <p>Готовые пресеты обхода DPI на выбор. Никакого ручного редактирования аргументов — просто выберите стратегию из выпадающего списка.</p>
-        <span class="tag">из коробки</span>
+        <h3>22 профиля winws + 24 zapret2</h3>
+        <p>Legacy winws и zapret2/winws2 поставляются отдельно. Синтаксис стратегий не переносится между движками; старые профили сохранены.</p>
+        <span class="tag">раздельные runtime</span>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>
@@ -443,13 +443,18 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4"/><path d="M14 12h.01"/><path d="M17.5 12h.01"/></svg></span>
-        <h3>Фильтрация игрового трафика</h3>
-        <p>Отдельные правила для игровых приложений — чтобы профиль не задевал то, что не должен.</p>
+        <h3>PUBG / BattlEye</h3>
+        <p>Античит не изменяется. Несовместимый WinDivert-режим блокируется при обнаружении игры; доступен отдельный игровой режим ByeDPI SOCKS5. Реальная совместимость не тестировалась.</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></span>
         <h3>Журнал и диагностика</h3>
-        <p>Живые логи работы движка и ручная HTTPS-проверка, чтобы сразу понять, работает ли обход на вашем провайдере.</p>
+        <p>Состояние BFE, TCP timestamps и конфликтов, журнал и HTTPS-проверки по запросу. Это не проверка QUIC, видео или скорости; применение системных изменений требует согласия.</p>
+      </div>
+      <div class="card glass reveal">
+        <span class="ico"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <h3>12 тем · 16 акцентов</h3>
+        <p>Независимый выбор темы и цветового акцента, компактные подтабы, FAQ, системные и специальные режимы доступности.</p>
       </div>
     </div>
   </div>
@@ -461,23 +466,23 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="section-head reveal">
       <span class="eyebrow">Как это работает</span>
       <h2 style="margin-top:18px">Три шага до запуска</h2>
-      <p>Z-Aura не переписывает пакетный движок — он формирует аргументы и напрямую запускает встроенный winws.</p>
+      <p>Z-Aura управляет отдельными пакетами winws и winws2, формирует аргументы выбранного профиля и сохраняет раздельные настройки движков.</p>
     </div>
     <div class="steps">
       <div class="step glass reveal">
         <div class="num">01</div>
         <h3>Скачайте один EXE</h3>
-        <p>Движок, драйвер WinDivert, списки, пресеты и шрифты уже встроены. Установленный .NET, WebView2 и NSSM не нужны.</p>
+        <p>Production-кандидат включает управляемый runtime и ресурсы. .NET устанавливать отдельно не нужно; системная защита автоматически не отключается.</p>
       </div>
       <div class="step glass reveal">
         <div class="num">02</div>
         <h3>Выберите профиль</h3>
-        <p>При старте WPF восстанавливает ресурсы по SHA-256 и проверяет подпись драйвера. Windows-защита автоматически не отключается.</p>
+        <p>WPF проверяет целостность встроенных ресурсов и подпись драйвера перед применимым запуском. Это не тест на чистой Windows или подтверждение совместимости конкретного драйвера.</p>
       </div>
       <div class="step glass reveal">
         <div class="num">03</div>
         <h3>Нажмите «Запустить»</h3>
-        <p>Z-Aura сам соберёт аргументы и запустит движок. Для фоновой работы можно установить службу — прямо из интерфейса.</p>
+        <p>Пользователь выбирает запуск движка. Для фоновой работы доступна отдельная служба Windows; системные изменения требуют согласия и не тестировались на чистой системе.</p>
       </div>
     </div>
   </div>
@@ -575,7 +580,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="section-head reveal">
       <span class="eyebrow">Приватность</span>
       <h2 style="margin-top:18px">Ваши настройки — на вашем устройстве</h2>
-      <p>Без аккаунтов Z-Aura и автоматической отправки профилей/журналов разработчику. Presence и добровольный OAuth обращаются к Discord; прокси — к Telegram и выбранным relay. Проверка обновлений обращается к GitHub (включая обычные данные соединения и IP); её можно отключить. Внешние ссылки открываются по нажатию.</p>
+      <p>Нет аккаунта Z-Aura и автоматической отправки профилей/журналов разработчику. Rich Presence всегда включена, обращается к Discord IPC и может показывать выбранные поля. Прокси обращается к Telegram и выбранным relay. Проверка обновлений обращается к GitHub с обычными данными соединения; настройки и журналы не включаются.</p>
     </div>
     <div class="priv">
       <div class="card glass reveal">
@@ -596,7 +601,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
         <div>
           <h3>Проверяемая сборка</h3>
-          <p>Целостность ресурсов сверяется по SHA-256 при каждом запуске, подпись драйвера проверяется перед стартом.</p>
+          <p>SHA-256 используется для проверки локальных ресурсов. Это проверка целостности, а не цифровая подпись издателя; текущая релизная сборка опубликована.</p>
         </div>
       </div>
     </div>
@@ -609,8 +614,9 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="dl reveal">
       <h2>Один файл. И он уже готов.</h2>
       <p class="lead">
-        Портативная сборка Z-Aura: встроенный движок zapret 1.10.4, драйвер, списки
-        и шрифты. Скопируйте EXE в любую папку и запустите — установщика нет.
+        Последняя публичная загрузка доступна через GitHub Releases. Кнопка может
+        скачать версию, отличную от релизной сборки 0.4.0; его ещё не публиковали.
+        Перед обновлением сохраните прежний EXE и данные.
       </p>
       <div class="dl-cta">
         <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" id="dl-link" title="Скачать Z-Aura.exe из последнего опубликованного GitHub Release">

@@ -1,0 +1,20 @@
+Z-Aura 0.4.0 hot-fix — new release
+
+Z-Aura 0.4.0 hot-fix is now available for Windows x64.
+
+What is new:
+
+• Telegram channel button keeps its label on one line and trims only when space is insufficient.
+
+• Tray menu header now uses the embedded Z-Aura PNG logo.
+
+• Primary buttons, toggles and indicators update their gradient and outline when the accent changes.
+
+• Version 0.4.0 includes 24 separate zapret2/winws2 profiles alongside 22 retained winws strategies, 12 themes, 16 accents, Windows diagnostics, FAQ, and updated tray and mini-overlay.
+
+Verification: 82 Node tests, 2287 self-test assertions and 334 GUI smoke checks passed locally; 158 screenshots were saved.
+
+Important: Z-Aura is not a VPN and does not hide your IP. PUBG/BattlEye, clean Windows, elevated WinDivert/TUN, live Discord/Telegram connections and ISP reachability require separate live testing. The app does not modify anti-cheat. Do not disable Windows security.
+
+Download: https://github.com/dopebeanie/Z-Aura/releases
+News: https://t.me/zaurafork

@@ -1,0 +1,11 @@
+Z-Aura 0.4.0 — hot-fix release
+
+Launch: Z-Aura.exe. The production EXE is self-contained and does not require separately installed .NET or Python. It may request administrator rights for operations that require them.
+
+The EXE is not digitally signed. Verify Z-Aura.sha256.txt before running it. Preserve existing portable.flag/data before replacing an older portable build.
+
+Release 0.4.0 includes 22 retained winws strategies, 24 separate zapret2 profiles, 12 themes, 16 accents, Windows diagnostics, PUBG/BattlEye safety boundaries, Discord Presence, compact subtabs, FAQ, tray and overlay updates.
+
+Verification: 82 Node tests, 2287 self-test assertions, 334 GUI smoke checks and 158 screenshots. Live PUBG/BattlEye, clean Windows, elevated engine/service, Discord/Telegram connections, reboot and ISP-specific reachability remain separate acceptance scenarios.
+
+Z-Aura is not a VPN and does not hide your IP. Do not disable antivirus, Secure Boot or driver-signature protection.

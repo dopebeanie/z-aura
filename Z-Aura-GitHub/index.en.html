@@ -358,11 +358,11 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <span class="eyebrow reveal">
       <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m6.08 9.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83l-3.5-1.59"/></svg>
-      Z-Aura 0.3.2 · test candidate
+      Z-Aura 0.4.0 · hot-fix release
     </span>
     <h1 class="reveal">Full control over <span class="grad">zapret</span> — without a single batch script</h1>
     <p class="lead reveal">
-      Z-Aura is a native Windows interface for zapret-discord-youtube 1.10.4. Choose DPI strategies and manage domain lists and profiles in a few clicks. One EXE, with everything bundled.
+      Z-Aura is a native Windows interface for two separate runtimes: legacy zapret/winws and zapret2/winws2. Choose profiles, edit lists and configure the app. PUBG/BattlEye compatibility has not been tested on a real gaming system.
     </p>
     <div class="hero-cta reveal">
       <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" title="Download Z-Aura.exe from the latest published GitHub release">
@@ -384,10 +384,10 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
       </span>
       <div>
-        <div class="st-title">Z-Aura 0.3.2 · Comfort</div>
-        <div class="st-sub">Clickable overlay · remembered Discord sign-in · RU / ENG</div>
+        <div class="st-title">Z-Aura 0.4.0 · release build</div>
+        <div class="st-sub">zapret2 · themes and accents · Windows diagnostics · RU / ENG</div>
       </div>
-      <span class="mini-pill">0.3.2 · candidate</span>
+      <span class="mini-pill">0.4.0 · release</span>
     </div>
   </div>
 </section>
@@ -398,31 +398,31 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="section-head reveal">
       <span class="eyebrow">Features</span>
       <h2 style="margin-top:18px">What used to take a script now takes a click</h2>
-      <p>The upstream packet engine remains unchanged. The candidate includes independent Telegram Proxy and Presence with Alt + Zapret + Proxy. Follow announcements in our Telegram channel.</p>
+      <p>Release 0.4.0 is available in GitHub Releases. It retains 22 winws profiles and adds a separate zapret2 runtime, themes and diagnostics. The download button points to the latest public release, which may be a different version.</p>
     </div>
     <div class="grid">
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></span>
         <h3>Updates for Z-Aura itself</h3>
         <p>Stable GitHub version checks, optional automatic downloads and SHA-256 verification. Installation requires restart confirmation and retains a backup EXE. The Flowseal runtime is not updated.</p>
-        <span class="tag">0.3.2 · test candidate</span>
+        <span class="tag">0.4.0 · hot-fix release</span>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="m3 11 18-8-4 18-6-6-4 3 1-5Z"/></svg></span>
         <h3>Telegram Proxy included</h3>
         <p>Independent On/Off, restart, configuration, port, uptime and logs. Python and dependencies are bundled. On confirms the local listener, not a guaranteed Telegram connection.</p>
-        <span class="tag">new · test candidate</span>
+        <span class="tag">new · hot-fix</span>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>
-        <h3>Refined Presence</h3>
-        <p>Alt, Zapret On/Off and Proxy On/Off in Discord, application uptime and automatic reconnection. A Telegram channel button accompanies the optional My Alt button.</p>
+        <h3>Discord Rich Presence</h3>
+        <p>Activity and its fields are always enabled, with no in-app toggle. The profile, status, counters and available adapter rates may be shown; interface-wide traffic is not specific to a game or website.</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg></span>
-        <h3>22 bundled strategies</h3>
-        <p>Ready-to-use DPI presets. No manual argument editing: choose a strategy from the list.</p>
-        <span class="tag">out of the box</span>
+        <h3>22 winws profiles + 24 zapret2</h3>
+        <p>Legacy winws and zapret2/winws2 ship separately. Strategy syntax is not translated between engines; existing profiles are retained.</p>
+        <span class="tag">separate runtimes</span>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>
@@ -441,13 +441,18 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4"/><path d="M14 12h.01"/><path d="M17.5 12h.01"/></svg></span>
-        <h3>Game traffic filtering</h3>
-        <p>Separate rules for game applications to keep profiles scoped to the intended traffic.</p>
+        <h3>PUBG / BattlEye</h3>
+        <p>Anti-cheat is not modified. An incompatible WinDivert mode is blocked when the game is detected; a separate ByeDPI SOCKS5 game mode is available. Live compatibility has not been tested.</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></span>
         <h3>Logs and diagnostics</h3>
-        <p>Live engine logs and manual HTTPS checks help you assess connectivity on your network.</p>
+        <p>BFE, TCP timestamps and conflict status, logs and user-requested HTTPS checks. This does not test QUIC, video or speed; system changes require consent.</p>
+      </div>
+      <div class="card glass reveal">
+        <span class="ico"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <h3>12 themes · 16 accents</h3>
+        <p>Independent theme and accent choices, compact subtabs, FAQ, and system and special accessibility modes.</p>
       </div>
     </div>
   </div>
@@ -459,23 +464,23 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="section-head reveal">
       <span class="eyebrow">How it works</span>
       <h2 style="margin-top:18px">Three steps to start</h2>
-      <p>Z-Aura does not rewrite the packet engine. It compiles arguments and directly starts bundled winws.</p>
+      <p>Z-Aura manages separate winws and winws2 packages, builds arguments for the selected profile and keeps engine settings separate.</p>
     </div>
     <div class="steps">
       <div class="step glass reveal">
         <div class="num">01</div>
         <h3>Download one EXE</h3>
-        <p>The engine, WinDivert driver, lists, presets and fonts are bundled. No installed .NET, WebView2 or NSSM is needed.</p>
+        <p>The production release includes its managed runtime and resources. No separate .NET installation is required; Windows security is not automatically disabled.</p>
       </div>
       <div class="step glass reveal">
         <div class="num">02</div>
         <h3>Choose a profile</h3>
-        <p>At startup, WPF verifies/restores resources using SHA-256 and checks the driver signature. Windows security is not automatically disabled.</p>
+        <p>WPF checks bundled-resource integrity and the driver signature before applicable launches. This is not a clean-Windows test or proof of compatibility for a particular driver.</p>
       </div>
       <div class="step glass reveal">
         <div class="num">03</div>
         <h3>Click Start</h3>
-        <p>Z-Aura compiles arguments and starts the engine. Install a service directly from the interface for background operation.</p>
+        <p>The user chooses whether to start an engine. A separate Windows service is available for background operation; system changes require consent and were not tested on a clean system.</p>
       </div>
     </div>
   </div>
@@ -573,7 +578,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="section-head reveal">
       <span class="eyebrow">Privacy</span>
       <h2 style="margin-top:18px">Your settings stay on your device</h2>
-      <p>No Z-Aura accounts or automatic profile/log uploads to the developer. Presence and voluntary OAuth contact Discord; Proxy contacts Telegram and selected relays. Version checks contact GitHub, including normal connection data and IP, and can be disabled. External links open on click.</p>
+      <p>There is no Z-Aura account or automatic upload of profiles/logs to the developer. Rich Presence is always enabled, connects to Discord IPC and may display selected fields. Proxy connects to Telegram and selected relays. Update checks contact GitHub with normal connection data; settings and logs are not included.</p>
     </div>
     <div class="priv">
       <div class="card glass reveal">
@@ -594,7 +599,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
         <div>
           <h3>Verifiable build</h3>
-          <p>Resources are checked against SHA-256 at each startup, and the driver signature is verified before launch.</p>
+          <p>SHA-256 is used to check local resources. This verifies integrity, not the publisher's digital signature; the release build is prepared.</p>
         </div>
       </div>
     </div>
@@ -607,7 +612,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="dl reveal">
       <h2>One file. Everything bundled.</h2>
       <p class="lead">
-        Portable Z-Aura bundles the zapret 1.10.4 engine, driver, lists and fonts. Copy the EXE to a folder and run it — no installer.
+        The latest public download is available through GitHub Releases. The button may download a version other than release build 0.4.0, which has not been published. Back up your previous EXE and data before upgrading.
       </p>
       <div class="dl-cta">
         <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" id="dl-link" title="Download Z-Aura.exe from the latest published GitHub release">
