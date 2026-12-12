@@ -24,8 +24,7 @@
 рядом с сохранёнными 22 стратегиями zapret 1 / winws. Сборка включает 12 тем,
 16 цветовых акцентов, компактные подтабы, FAQ и диагностику Windows. Hot-fix
 исправляет обрезку Telegram-кнопки, добавляет логотип в меню трея и синхронизирует
-акцент кнопок с выбранной темой. Подробности — в [заметке hot-fix](docs/UPDATE-0.4.0-HOTFIX.md)
-и [матрице 0.4.0](docs/UPDATE-0.4.0-WORK.md).
+акцент кнопок с выбранной темой. Подробности — в [заметке hot-fix](docs/UPDATE-0.4.0-HOTFIX.md).
 
 **PUBG / BattlEye:** приложение не модифицирует anti-cheat. При обнаруженной игре
 несовместимый режим перехвата WinDivert блокируется; доступен отдельный игровой
@@ -36,22 +35,23 @@
 Отображаемые профиль, состояние и счётчики могут быть видны в Discord. Скорость
 адаптеров — общий счётчик интерфейсов, не трафик отдельного приложения или сайта.
 
-**Статус:** релизная сборка и отдельный архив 0.4.0 hot-fix подготовлены локально.
-GitHub Release, push, сайт и пост Telegram не опубликованы. Clean Windows, elevated WinDivert/TUN, реальные настройки Windows,
-Discord/Telegram-соединения, видео/voice и BattlEye требуют отдельных испытаний.
-Перед публичным распространением необходимо проверить лицензии и исходники
-сторонних компонентов. [Чек-лист будущей публикации](docs/PUBLISH-0.4.0.md).
+**Статус:** [GitHub Release v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0)
+опубликован; [Z-Aura.exe](https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.0/Z-Aura.exe)
+и SHA-256 доступны на странице релиза. Этот репозиторий содержит публичные материалы,
+но не исходный код приложения. Telegram-пост подготовлен, публикация в канале не выполнялась.
+Clean Windows, elevated WinDivert/TUN, реальные настройки Windows, Discord/Telegram-соединения,
+видео/voice и BattlEye требуют отдельных испытаний.
 
-**English:** the locally assembled 0.4.0 hot-fix release build adds a separate 24-profile Flowseal 2.0.0
+**English:** the published 0.4.0 hot-fix release adds a separate 24-profile Flowseal 2.0.0
 zapret2/winws2 runtime alongside the retained 22 legacy winws strategies, 12 themes,
 16 accents, Windows readiness diagnostics, FAQ and compact subtabs. The hot-fix
 corrects the Telegram sidebar button, uses the project PNG in the tray menu, and
 updates button colors with the selected accent. PUBG/BattlEye
 compatibility is not live-tested; the app does not modify anti-cheat and blocks an
 incompatible WinDivert mode while the game is detected. Presence is always on;
-adapter rates are interface-wide, not per-app/site. No release, site deployment or
-Telegram post has been published. Redistribution review and clean-machine/live
-acceptance remain required before public distribution.
+adapter rates are interface-wide, not per-app/site. The GitHub Release is public; this
+repository intentionally excludes application source code. The Telegram announcement
+is a draft and has not been posted. Clean-machine/live acceptance remains separate.
 
 ## Новое в Z-Aura 0.3.2 · история / Previous update
 
@@ -93,10 +93,9 @@ Also: persistent RU/ENG, skippable tutorial, tray restore and optional mini over
 Discord profile in the lower sidebar, an offline local return page with a **Return to the app**
 button, and corrected navigation/log/settings layouts. Original 22 strategies remain intact.
 
-> **Статус релиза / Release status:** релизная сборка hot-fix подготовлена локально;
-> GitHub Release ещё не опубликован. Живой OAuth, реальное видео, elevated driver/service
-> и чистая Windows ещё требуют проверки. `Proxy: On` означает готовый локальный слушатель,
-> не гарантированное подключение к Telegram.
+> **Текущий релиз / Current release:** [Z-Aura 0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0).
+> Живой OAuth, реальное видео, elevated driver/service и чистая Windows требуют отдельной
+> проверки. `Proxy: On` означает готовый локальный слушатель, не гарантированное подключение к Telegram.
 
 ## Пожертвования / Donate
 
@@ -128,11 +127,13 @@ the details and recipient. Z-Aura never asks for your CVV, PIN or verification c
 | ![Обновления приложения во вкладке О проекте](Z-Aura-GitHub/assets/screenshots/updates-ru.png) | ![Z-Aura update settings in English](Z-Aura-GitHub/assets/screenshots/updates-en.png) |
 | **Пожертвования · RU** | **Donate · ENG** |
 | ![Добровольная поддержка Z-Aura](Z-Aura-GitHub/assets/screenshots/donate-ru.png) | ![Optional donations in English](Z-Aura-GitHub/assets/screenshots/donate-en.png) |
-| **Внешний вид / Appearance** | **Discord Return · браузер / browser** |
-| ![Переключатели без залипшей обводки](Z-Aura-GitHub/assets/screenshots/appearance-light.png) | ![Настоящая локальная страница возврата Discord 0.3.2](Z-Aura-GitHub/assets/screenshots/discord-return.png) |
+| **Внешний вид / Appearance** | **Панель управления · RU** |
+| ![Настройки внешнего вида Z-Aura 0.4.0](Z-Aura-GitHub/assets/screenshots/appearance-light.png) | ![Панель управления Z-Aura 0.4.0 на русском](Z-Aura-GitHub/assets/screenshots/control-panel-ru.png) |
+| **Control Panel · ENG** | **Остановка профиля / Stop action** |
+| ![Z-Aura 0.4.0 Control Panel in English](Z-Aura-GitHub/assets/screenshots/control-panel-en.png) | ![Stop profile button in Z-Aura 0.4.0](Z-Aura-GitHub/assets/screenshots/stop-action.png) |
 
-<sub>Снимки настоящего WPF-интерфейса из автоматических проверок. Данные и состояния тестовые;
-скриншоты не подтверждают живое подключение к Discord, Telegram или обход DPI.</sub>
+<sub>Скриншоты сняты с production EXE 0.4.0 в изолированном GUI smoke. Данные и состояния тестовые;
+они не подтверждают живое подключение к Discord, Telegram или обход DPI.</sub>
 
 <a id="ru"></a>
 ## Русский
@@ -175,7 +176,7 @@ SHA-256 из GitHub проверяет целостность, но не зам�
 
 ### Скачать и начать
 
-1. Откройте [GitHub Releases](https://github.com/dopebeanie/Z-Aura/releases) и скачайте EXE нужной версии. До публикации 0.4.0 hot-fix ссылка может вести на более старый файл. Проверьте SHA-256 именно скачанного файла.
+1. Откройте [GitHub Release v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0), скачайте `Z-Aura.exe` и проверьте SHA-256 именно скачанного файла.
 2. Поместите EXE в папку с разрешённой записью. Установщик и отдельные .NET/Python не нужны — зависимости встроены.
 3. Запустите Z-Aura. Production-сборка запрашивает права администратора при запуске: они нужны для движка/службы.
 4. Выберите стратегию и нажмите **«Запустить профиль»**. Если доступа нет, попробуйте другой ALT и посмотрите журнал.
@@ -228,7 +229,7 @@ Public Bot не относится к этому входу. Живой вход
 <a id="en"></a>
 ## English
 
-**Z-Aura 0.4.0** is a locally assembled hot-fix release build for a native Windows interface to
+**Z-Aura 0.4.0** is the published hot-fix release for a native Windows interface to
 Flowseal's legacy zapret runtime and separate zapret2/winws2 runtime. It retains 22
 legacy strategies and adds 24 zapret2 strategies, 12 themes and 16 accent colors.
 Windows readiness diagnostics, FAQ and compact subtabs are included.
@@ -237,11 +238,12 @@ PUBG/BattlEye is not live-tested. The app does not modify anti-cheat; a detected
 blocks an incompatible WinDivert interception mode and offers a separate ByeDPI
 SOCKS5 mode. Discord Rich Presence is always enabled without an app toggle. Session
 counters and adapter totals can be displayed; adapter rates are not per-app/site traffic.
-No GitHub release, website deployment or Telegram post has been published.
+The GitHub Release is public. The public repository contains release materials, not application
+source code; the Telegram announcement is prepared but has not been posted.
 
 ### Getting started
 
-1. Download your selected build from [Releases](https://github.com/dopebeanie/Z-Aura/releases) and verify its exact SHA-256.
+1. Download `Z-Aura.exe` from [GitHub Release v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0) and verify its exact SHA-256.
 2. Put the EXE in a writable folder. No installer, separately installed .NET/Python, WebView2 or NSSM is required.
 3. Launch it and accept the production build's administrator prompt if you trust the source.
 4. Select a strategy and click **Start profile**; try another ALT and check logs if needed.
@@ -293,41 +295,18 @@ YouTube Focus and hosts samples are experimental, not universal connectivity fix
 Publisher signing, redistribution/source obligations and clean-Windows/live driver/service
 acceptance still need review.
 
-## Разработчикам / Development
+## Материалы релиза / Release materials
 
-Current desktop: **.NET 10 / WPF + native C bootstrap (LLVM-MinGW)**. React/Tauri in
-`src` / `src-tauri` is a separate prototype, not the shipping EXE.
+Этот публичный репозиторий содержит README, сайт, скриншоты, уведомления и release-документацию;
+исходный код приложения здесь намеренно не размещён. Исполняемый файл распространяется отдельно
+как asset GitHub Release, а не коммитится в Git.
 
-Build requirements: Windows x64, .NET SDK 10.0.x with WindowsDesktop, Node 24+ and
-`tools/llvm-mingw-20261117-msvcrt-x86_64`. Pinned local inputs are in `upstream` and
-`desktop/Z-Aura/assets`; retain them and dependency caches for offline builds.
-
-```powershell
-# After initial dependency restore; keep intermediate and output folders versioned.
-dotnet build desktop/Z-Aura/Z-Aura.csproj -c Release -p:BaseIntermediateOutputPath=obj/0.4.0/ -o artifacts/build-0.4.0 -p:TreatWarningsAsErrors=true --no-restore
-dotnet publish desktop/Z-Aura/Z-Aura.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:TreatWarningsAsErrors=true -p:BaseIntermediateOutputPath=obj/0.4.0/ -o artifacts/managed-final-0.4.0
-node scripts/build-bootstrap.mjs --input-exe artifacts/managed-final-0.4.0/Z-Aura.exe --output-dir artifacts/portable-final-0.4.0 --build-dir artifacts/bootstrap-build-final-0.4.0
-node scripts/verify-portable.mjs --artifact-dir artifacts/portable-final-0.4.0 --managed-exe artifacts/managed-final-0.4.0/Z-Aura.exe
-node --test tests/*.test.mjs
-node scripts/audit-control-localization.mjs
-```
-
-**Current hot-fix release build:** `artifacts/portable-hotfix-0.4.0/Z-Aura.exe` · **0.4.0.0** ·
-**132,791,312 bytes**. The executable is not digitally signed and has not been published.
-Its SHA-256 is listed in `artifacts/delivery-0.4.0-hotfix/SHA256SUMS.txt`.
-
-Backend, GUI and Node reports plus exact live-acceptance gaps are listed in the
-[0.4.0 acceptance matrix](docs/UPDATE-0.4.0-WORK.md). Historical figures below refer
-to older versions and are not evidence for this release build.
-
-- [Start here · 0.4.0](docs/START-HERE-0.4.0.txt)
-- [Telegram draft for the hot-fix](docs/TELEGRAM-POST-0.4.0-HOTFIX.txt)
-- [Original 0.4.0 Telegram draft](docs/TELEGRAM-POST-0.4.0.txt)
-- [Future publication checklist](docs/PUBLISH-0.4.0.md)
-- [Historical 0.3.3 acceptance](docs/UPDATE-0.3.3-WORK.md)
-- [Desktop architecture and build](docs/DESKTOP-PORTABLE.md)
-- [Telegram Proxy](docs/TELEGRAM-PROXY.md) · [Discord Presence](docs/DISCORD-PRESENCE.md)
-- [DNS/hosts wizard](docs/HOSTS-REPAIR.md)
+- [Скачать Z-Aura.exe · v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.0/Z-Aura.exe)
+- [GitHub Release v0.4.0 и SHA-256](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0)
+- [Начало работы · 0.4.0](docs/START-HERE-0.4.0.txt)
+- [Release notes · hot-fix](docs/UPDATE-0.4.0-HOTFIX.md)
+- [Черновик Telegram-поста](docs/TELEGRAM-POST-0.4.0-HOTFIX.txt)
+- [Содержимое репозитория](REPOSITORY-CONTENTS.md)
 
 ## Авторы и лицензии / Credits and licensing
 
@@ -346,6 +325,5 @@ Keep their licenses/notices and comply with applicable corresponding-source obli
 
 The existing public [Terms](https://dopebeanie.github.io/z-aura-confidentiality-policy/terms.html)
 and [Privacy](https://dopebeanie.github.io/z-aura-confidentiality-policy/privacy.html) pages
-describe an earlier revision. Updated 0.4.0 templates are built only into a local draft with
-placeholders; no legal-page deployment or new publication approval is part of this release build.
-See [the 0.4.0 legal/source checklist](docs/PUBLISH-0.4.0.md).
+describe an earlier revision and have not been redeployed for 0.4.0. See [NOTICE.md](NOTICE.md)
+for third-party components, notices and applicable redistribution/source obligations.
