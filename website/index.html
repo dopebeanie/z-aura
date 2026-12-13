@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Z-Aura — нативный интерфейс для zapret</title>
-<meta name="description" content="Z-Aura — Windows-интерфейс для zapret-discord-youtube. Стратегии обхода DPI, профили, редактор списков и fake-файлы без bat-файлов.">
+<title>Z-Aura 0.4.1 — интерфейс для zapret и zapret2 под Windows</title>
+<meta name="description" content="Скачайте Z-Aura 0.4.1 для Windows 10/11 x64. Управляйте профилями zapret и zapret2, настраивайте оформление и кнопки Discord. Инструкции по обновлению и SHA-256.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,6 +80,7 @@ section{padding:96px 0;position:relative}
 h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.12}
 .section-head{max-width:640px;margin-bottom:48px}
 .section-head p{margin-top:14px;font-size:17px;line-height:1.65;color:var(--muted)}
+.text-link{color:var(--accent-deep);font-weight:700;text-underline-offset:.18em}
 .icon{width:22px;height:22px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
 
 /* ---------- Кнопки ---------- */
@@ -358,20 +359,18 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <span class="eyebrow reveal">
       <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m6.08 9.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83l-3.5-1.59"/></svg>
-      Z-Aura 0.4.0 · hot-fix release
+      Z-Aura 0.4.1 · стабильный релиз
     </span>
     <h1 class="reveal">Полный контроль над <span class="grad">zapret</span> — без единого bat-файла</h1>
     <p class="lead reveal">
-      Z-Aura — нативный Windows-интерфейс для двух раздельных runtime: legacy zapret/winws
-      и zapret2/winws2. Выбирайте профиль, редактируйте списки и настраивайте приложение.
-      Проверка совместимости PUBG/BattlEye на реальной игровой системе не проводилась.
+      Выбирайте профили zapret и zapret2, редактируйте списки и следите за работой движка в одном окне. Всё для запуска на Windows 10/11 x64 уже в одном EXE.
     </p>
     <div class="hero-cta reveal">
       <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" title="Скачать Z-Aura.exe из последнего опубликованного GitHub Release">
         <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
         Скачать Z-Aura
       </a>
-      <a class="btn btn-glass" href="#how">Как это работает</a>
+      <a class="btn btn-glass" href="#download">Как обновиться с 0.4.0</a>
       <a class="btn btn-glass" href="https://t.me/zaurafork" target="_blank" rel="noopener noreferrer">Telegram · @zaurafork</a>
     </div>
     <div class="reveal">
@@ -386,10 +385,10 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
       </span>
       <div>
-        <div class="st-title">Z-Aura 0.4.0 · release build</div>
-        <div class="st-sub">zapret2 · темы и акценты · диагностика Windows · RU / ENG</div>
+        <div class="st-title">Что нового в Z-Aura 0.4.1</div>
+        <div class="st-sub">Переходы, палитры, обновления и кнопки Discord · <a class="text-link" href="https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1">Все изменения</a></div>
       </div>
-      <span class="mini-pill">0.4.0 · release</span>
+      <span class="mini-pill">RU / ENG</span>
     </div>
   </div>
 </section>
@@ -399,26 +398,25 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Возможности</span>
-      <h2 style="margin-top:18px">Всё, что раньше был сценарий — теперь клик</h2>
-      <p>Релиз 0.4.0 доступен в GitHub Releases. Он сохраняет 22 профиля winws и добавляет отдельный zapret2 runtime, новые темы и диагностику. Кнопка загрузки ведёт к последнему публичному релизу, который может быть другой версии.</p>
+      <h2 style="margin-top:18px">От выбора профиля до настройки Discord</h2>
+      <p>В Z-Aura 0.4.1 исправили проверку обновлений и вернули обе кнопки в Discord. Палитры применяются сразу, а при быстром переключении вкладок анимация продолжается с текущей позиции.</p>
     </div>
     <div class="grid">
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></span>
-        <h3>Обновления самого Z-Aura</h3>
-        <p>Проверка стабильной версии на GitHub, добровольная автозагрузка и проверка SHA-256. Установка — после подтверждения перезапуска, с резервным EXE. Runtime Flowseal не обновляется.</p>
-        <span class="tag">0.4.0 · hot-fix release</span>
+        <h3>Обновления Z-Aura</h3>
+        <p>В 0.4.1 исправили метаданные EXE и сохранили проверку SHA-256. С версии 0.3.3 можно обновиться прямо в приложении. Для 0.4.0 потребуется один раз заменить файл вручную.</p>
+        <a class="tag text-link" href="#download">Как обновиться</a>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="m3 11 18-8-4 18-6-6-4 3 1-5Z"/></svg></span>
         <h3>Telegram Proxy внутри</h3>
         <p>Независимые ON/OFF, перезапуск, конфиг, порт, uptime и журнал. Python и зависимости включены в EXE. Статус On подтверждает локальный слушатель, не гарантирует соединение Telegram.</p>
-        <span class="tag">новое · hot-fix</span>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>
         <h3>Discord Rich Presence</h3>
-        <p>Активность и поля включены постоянно без переключателя в приложении. Показываются профиль, состояние, счётчики и доступная скорость адаптеров; общий трафик интерфейсов не является статистикой конкретной игры или сайта.</p>
+        <p>«Мои настройки» открывает вашу ссылку из поля «Настройки → Discord → Мой Alt». Если поле пустое, откроется <a class="text-link" href="https://github.com/dopebeanie/Z-Aura/blob/main/docs/SETTINGS.md">инструкция на GitHub</a>. В режиме стримера видна только кнопка «Telegram-канал».</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg></span>
@@ -453,8 +451,8 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-        <h3>12 тем · 16 акцентов</h3>
-        <p>Независимый выбор темы и цветового акцента, компактные подтабы, FAQ, системные и специальные режимы доступности.</p>
+        <h3>12 палитр · 16 акцентов</h3>
+        <p>Выберите палитру, и фон со стеклянными панелями сразу изменится в светлом или тёмном режиме. Цвет кнопок и других элементов управления настраивается отдельно.</p>
       </div>
     </div>
   </div>
@@ -472,7 +470,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       <div class="step glass reveal">
         <div class="num">01</div>
         <h3>Скачайте один EXE</h3>
-        <p>Production-кандидат включает управляемый runtime и ресурсы. .NET устанавливать отдельно не нужно; системная защита автоматически не отключается.</p>
+        <p>Сохраните Z-Aura.exe в отдельную папку и запустите его. Все необходимые компоненты .NET уже внутри.</p>
       </div>
       <div class="step glass reveal">
         <div class="num">02</div>
@@ -494,7 +492,8 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
     <div class="section-head reveal">
       <span class="eyebrow">Интерфейс</span>
       <h2 style="margin-top:18px">Стекло, а не окно Windows</h2>
-      <p>Ни одного нативного контрола, ни одной системной иконки. Всё отрисовано кастомно — от скроллбаров до переключателей.</p>
+      <p>При быстрых переходах страницы сохраняют положение и прозрачность, а кнопки не сбрасывают масштаб. Меню трея открывается с первого кадра. При восстановлении окна убрали повторный вызов показа.</p>
+      <p>Скрытые вкладки настроек и фоновой работы загружаются при первом открытии. Упростили отрисовку градиентов, убрали лишние анимации галочек в таблицах и чтение ненужных файлов в «Списках».</p>
     </div>
 
     <div class="app-window glass reveal" role="img" aria-label="Мокап интерфейса приложения Z-Aura">
@@ -601,7 +600,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
         <div>
           <h3>Проверяемая сборка</h3>
-          <p>SHA-256 используется для проверки локальных ресурсов. Это проверка целостности, а не цифровая подпись издателя; текущая релизная сборка опубликована.</p>
+          <p>Сверьте SHA-256 скачанного EXE с контрольной суммой в <a class="text-link" href="https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1">релизе 0.4.1</a>. Файл распространяется без цифровой подписи издателя.</p>
         </div>
       </div>
     </div>
@@ -612,12 +611,9 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
 <section id="download">
   <div class="wrap">
     <div class="dl reveal">
-      <h2>Один файл. И он уже готов.</h2>
-      <p class="lead">
-        Последняя публичная загрузка доступна через GitHub Releases. Кнопка может
-        скачать версию, отличную от релизной сборки 0.4.0; его ещё не публиковали.
-        Перед обновлением сохраните прежний EXE и данные.
-      </p>
+      <h2>Скачать Z-Aura 0.4.1</h2>
+      <p class="lead"><strong>С версии 0.4.0</strong> один раз замените EXE вручную. Выберите «Выход» в меню трея и замените только <b>Z-Aura.exe</b> в прежней папке. Сохраните <b>portable.flag</b> и папку <b>data</b>, если они есть. Запустите приложение.</p>
+      <p class="lead"><strong>С версии 0.3.3</strong> обновитесь напрямую через «Настройки → О проекте → Обновления Z-Aura».</p>
       <div class="dl-cta">
         <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" id="dl-link" title="Скачать Z-Aura.exe из последнего опубликованного GitHub Release">
           <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
@@ -629,7 +625,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       <div class="dl-meta">
         <span><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m9 12 2 2 4-4"/></svg>Windows 10/11 · x64</span>
         <span><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m9 12 2 2 4-4"/></svg>Без установки зависимостей</span>
-        <span><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m9 12 2 2 4-4"/></svg>SHA-256 в описании релиза</span>
+        <span><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m9 12 2 2 4-4"/></svg><a class="text-link" href="https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1">Изменения и SHA-256</a></span>
       </div>
     </div>
   </div>
