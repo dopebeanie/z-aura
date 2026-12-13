@@ -175,40 +175,9 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-hei
 .step p{font-size:14.5px;line-height:1.65;color:var(--muted)}
 .step .code{font-size:12.5px;background:rgba(124,58,237,.10);color:var(--accent-deep);border-radius:8px;padding:2px 8px;font-family:'JetBrains Mono',Consolas,monospace}
 
-/* ---------- Мокап интерфейса ---------- */
-.app-window{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
-.win-titlebar{display:flex;align-items:center;gap:8px;padding:13px 18px;background:var(--glass-strong);border-bottom:1px solid var(--stroke)}
-.win-btn{width:12px;height:12px;border-radius:50%;border:none;cursor:pointer;transition:transform .4s var(--spring)}
-.win-btn:hover{transform:scale(1.25)}
-.win-btn-1{background:linear-gradient(135deg,#A78BFA,#7C3AED)}
-.win-btn-2{background:rgba(124,58,237,.45)}
-.win-btn-3{background:rgba(124,58,237,.25)}
-.win-title{margin-left:10px;font-size:12.5px;font-weight:600;color:var(--muted)}
-.win-body{display:grid;grid-template-columns:200px minmax(0,1fr);min-height:380px}
-.win-side{padding:18px 12px;border-right:1px solid var(--stroke);background:rgba(255,255,255,.35);display:flex;flex-direction:column;gap:4px}
-.win-nav{display:flex;align-items:center;gap:11px;padding:10px 13px;border-radius:11px;font-size:13.5px;font-weight:600;color:var(--muted);cursor:pointer;transition:all .35s var(--ease)}
-.win-nav .icon{width:17px;height:17px}
-.win-nav:hover{color:var(--accent-deep);background:rgba(124,58,237,.08)}
-.win-nav.active{color:var(--accent-deep);background:rgba(124,58,237,.14);box-shadow:inset 0 0 0 1px rgba(124,58,237,.18)}
-.win-main{padding:24px;display:flex;flex-direction:column;gap:16px}
-.win-card{border-radius:16px;background:rgba(255,255,255,.55);border:1px solid var(--stroke);padding:18px 20px}
-.win-card .row{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.win-card .lab{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
-.win-card .val{font-size:15px;font-weight:700;margin-top:5px}
-.win-run{
-  margin-top:auto;display:flex;align-items:center;justify-content:center;gap:11px;
-  padding:17px;border-radius:14px;border:none;cursor:pointer;
-  font-family:inherit;font-size:15px;font-weight:700;color:#fff;
-  background:linear-gradient(135deg,#8B5CF6,#7C3AED);
-  box-shadow:0 8px 24px var(--accent-glow);position:relative;
-  transition:transform .45s var(--spring);
-}
-.win-run:hover{transform:scale(1.02)}
-.win-run:active{transform:scale(.98)}
-.win-run::after{content:"";position:absolute;inset:-6px;border-radius:18px;border:2px solid var(--accent);opacity:0;animation:pulse 2.2s ease-out infinite}
-.win-run .icon{width:18px;height:18px;stroke:#fff;stroke-width:2.2;fill:#fff;stroke:none}
-.win-log{font-family:Consolas,'JetBrains Mono',monospace;font-size:11.5px;line-height:1.9;color:var(--muted)}
-.win-log b{color:var(--accent-deep);font-weight:700}
+/* ---------- Скриншот приложения ---------- */
+.app-screenshot{max-width:980px;margin:0 auto;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.app-screenshot img{display:block;width:100%;height:auto}
 .ui-features{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
 .chip{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:600;color:var(--text);
   background:var(--glass);border:1px solid var(--stroke);border-radius:999px;padding:10px 18px;
@@ -265,14 +234,11 @@ footer{padding:56px 0 44px;border-top:1px solid rgba(124,58,237,.14)}
 
 /* ---------- Reduced motion ---------- */
 html.reduce-motion{scroll-behavior:auto}
-html.reduce-motion .blob,html.reduce-motion .status-dot::before,html.reduce-motion .win-run::after{animation:none}
+html.reduce-motion .blob,html.reduce-motion .status-dot::before{animation:none}
 html.reduce-motion .reveal{transition:opacity .1s linear;transform:none}
 html.reduce-motion .btn,html.reduce-motion .card,html.reduce-motion .chip,html.reduce-motion .switch::after{transition-duration:.1s}
 
 @media (max-width:900px){
-  .win-body{grid-template-columns:minmax(0,1fr)}
-  .win-side{flex-direction:row;overflow-x:auto;border-right:none;border-bottom:1px solid var(--stroke)}
-  .win-nav{white-space:nowrap}
   section{padding:72px 0}
 }
 @media (max-width:640px){
@@ -281,10 +247,6 @@ html.reduce-motion .btn,html.reduce-motion .card,html.reduce-motion .chip,html.r
   .nav-links{gap:2px}
   .nav-links a{font-size:12px;padding:8px 9px}
   .nav .btn-nav{grid-column:1/-1;grid-row:3}
-  .win-main{min-width:0;padding:16px}
-  .win-card .row{flex-wrap:wrap}
-  .win-card .mini-pill{max-width:100%;white-space:normal}
-  .win-log{overflow-wrap:anywhere}
   .hero{padding:260px 0 72px}
   .hero-status{grid-template-columns:auto 1fr;padding:20px}
   .hero-status .mini-pill{display:none}
@@ -292,7 +254,7 @@ html.reduce-motion .btn,html.reduce-motion .card,html.reduce-motion .chip,html.r
 html[data-theme="dark"]{color-scheme:dark;--text:#f3ecff;--muted:#c4b9d3;--accent:#b997ff;--accent-deep:#d0b3ff;--accent-soft:rgba(180,135,255,.16);--glass:rgba(40,33,49,.82);--glass-strong:rgba(48,39,59,.95);--glass-modal:#30273b;--stroke:rgba(205,176,239,.24);--shadow:0 8px 32px #0003;--shadow-lg:0 24px 64px #0005}
 html[data-theme="dark"] body{background:linear-gradient(160deg,#1c1825,#281e36 55%,#241b30)}
 html[data-theme="dark"] .hero h1 .grad{background-image:linear-gradient(120deg,#b997ff,#dfcaff,#c5a2ff)}
-html[data-theme="dark"] .hero-note,html[data-theme="dark"] .win-side,html[data-theme="dark"] .win-card{background:var(--glass)}
+html[data-theme="dark"] .hero-note{background:var(--glass)}
 html[data-theme="dark"] .dl,html[data-theme="dark"] .donate-panel{background:linear-gradient(135deg,#30273b,#3d2b50)}
 html[data-theme="dark"] .btn-glass:hover{background:var(--glass-strong)}
 html[data-theme="dark"]{--scroll-thumb:rgba(200,168,255,.4);--scroll-hover:rgba(200,168,255,.7)}
@@ -308,9 +270,9 @@ html[data-theme="dark"]{--scroll-thumb:rgba(200,168,255,.4);--scroll-hover:rgba(
 .theme-picker button[aria-checked="true"]{color:var(--accent-deep);background:var(--accent-soft);border-color:var(--accent-glow);box-shadow:0 2px 8px var(--accent-glow)}
 .theme-picker button:disabled{cursor:default;opacity:.55}
 html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{transition:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.blob,.status-dot::before,.win-run::after{animation:none}.reveal{opacity:1;transform:none;transition:none}.theme-picker button,.site-preferences a,.nav-links a{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.blob,.status-dot::before{animation:none}.reveal{opacity:1;transform:none;transition:none}.theme-picker button,.site-preferences a,.nav-links a{transition:none}}
 @media(prefers-reduced-transparency:reduce){.glass,.btn-glass,.chip{background:var(--glass-modal);backdrop-filter:none}}
-@media(forced-colors:active){html{scrollbar-color:auto}body,.glass,.dl,.donate-panel,.win-card{background:Canvas;color:CanvasText;box-shadow:none}.hero h1 .grad{background:none;-webkit-text-fill-color:CanvasText}.btn,.site-preferences a,.theme-picker{border:1px solid ButtonText}.theme-picker button{color:ButtonText;box-shadow:none}.theme-picker button[aria-checked="true"]{border:2px solid Highlight;color:Highlight}}
+@media(forced-colors:active){html{scrollbar-color:auto}body,.glass,.dl,.donate-panel{background:Canvas;color:CanvasText;box-shadow:none}.hero h1 .grad{background:none;-webkit-text-fill-color:CanvasText}.btn,.site-preferences a,.theme-picker{border:1px solid ButtonText}.theme-picker button{color:ButtonText;box-shadow:none}.theme-picker button[aria-checked="true"]{border:2px solid Highlight;color:Highlight}}
 </style>
 </head>
 <body>
@@ -496,71 +458,9 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       <p>Hidden settings and background service tabs load when you first open them. Gradients take less work to draw, read-only checkmarks no longer animate, and Lists skips unnecessary file reads.</p>
     </div>
 
-    <div class="app-window glass reveal" role="img" aria-label="Z-Aura interface mockup">
-      <div class="win-titlebar">
-        <span class="win-btn win-btn-1"></span>
-        <span class="win-btn win-btn-2"></span>
-        <span class="win-btn win-btn-3"></span>
-        <span class="win-title">Z-Aura</span>
-      </div>
-      <div class="win-body">
-        <aside class="win-side" aria-hidden="true">
-          <span class="win-nav active">
-            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
-            Overview
-          </span>
-          <span class="win-nav">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg>
-            Strategies
-          </span>
-          <span class="win-nav">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg>
-            Lists
-          </span>
-          <span class="win-nav">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 12.34-9.17 4.16a2 2 0 0 1-1.66 0L2 12.34"/></svg>
-            Fake files
-          </span>
-          <span class="win-nav">
-            <svg class="icon" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg>
-            Logs
-          </span>
-          <span class="win-nav">
-            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
-            Settings
-          </span>
-        </aside>
-        <div class="win-main">
-          <div class="win-card">
-            <div class="row">
-              <div>
-                <div class="lab">Status</div>
-                <div class="val">Engine active</div>
-              </div>
-              <span class="mini-pill">Profile: Discord + YouTube</span>
-            </div>
-          </div>
-          <div class="win-card">
-            <div class="row">
-              <div>
-                <div class="lab">Strategy</div>
-                <div class="val">Custom strategy · 4 blocks</div>
-              </div>
-              <svg class="icon" style="color:var(--accent)" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
-            </div>
-          </div>
-          <button class="win-run" type="button" tabindex="-1">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M8 5.14v13.72L19 12 8 5.14Z"/></svg>
-            Stop
-          </button>
-          <div class="win-card win-log" aria-hidden="true">
-            <b>[ok]</b> Discord + YouTube profile loaded<br>
-            <b>[ok]</b> WinDivert signature verified<br>
-            <b>[run]</b> winws · 3 filters · fake TLS hello
-          </div>
-        </div>
-      </div>
-    </div>
+    <figure class="app-screenshot glass reveal">
+      <img src="assets/screenshots/control-panel-en.png" alt="Screenshot of the Z-Aura application interface" width="980" height="800" loading="lazy" decoding="async">
+    </figure>
 
     <div class="ui-features">
       <span class="chip reveal"><svg class="icon" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="19" cy="13" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="10" cy="19" r="2.5"/></svg>Light and dark themes</span>
