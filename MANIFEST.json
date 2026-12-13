@@ -1,7 +1,7 @@
 {
   "product": "Z-Aura",
-  "version": "0.4.0",
-  "release": "hot-fix",
+  "version": "0.4.1",
+  "release": "patch",
   "sourceCodeIncluded": false,
   "repositoryContents": [
     "README.md",
@@ -23,12 +23,13 @@
   ],
   "executable": {
     "file": "Z-Aura.exe",
-    "sha256": "e710ba0fe19dbade6db89c113488dbe3b22f1e07cf19047dddd164d9a4708e13",
-    "download": "https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.0/Z-Aura.exe"
+    "sha256": "4866ea6714ae209dde5106b59abea5c4869484c77457fb726e68faa2b8fce7c0",
+    "download": "https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.1/Z-Aura.exe"
   },
   "checks": {
     "node": "82 passed, 0 failed",
-    "selfTest": "2287 assertions passed",
-    "guiSmoke": "334 PASS records; 158 screenshots; no FAILED record"
+    "selfTest": "2288 assertions passed",
+    "guiSmoke": "403 PASS records, 158 screenshots, no FAILED record",
+    "motionSmoke": "8 WPF scenarios, 6 continuity and completion checks passed"
   }
 }

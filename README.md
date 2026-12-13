@@ -4,7 +4,7 @@
   <p><strong>Ваш поток. Ваши правила.<br>Your flow. Your rules.</strong></p>
   <p>Нативный интерфейс для zapret · Windows 10/11 x64 · Один portable EXE</p>
   <p>
-    <img src="https://img.shields.io/badge/version-0.4.0-7C3AED?style=flat-square" alt="Version 0.4.0">
+    <img src="https://img.shields.io/badge/version-0.4.1-7C3AED?style=flat-square" alt="Version 0.4.1">
     <img src="https://img.shields.io/badge/.NET_10-WPF-8B5CF6?style=flat-square" alt=".NET 10 / WPF">
     <img src="https://img.shields.io/badge/Interface-RU_%2F_ENG-A78BFA?style=flat-square" alt="RU / ENG">
   </p>
@@ -18,7 +18,25 @@
 > **Не VPN.** Z-Aura не скрывает IP, не добавляет VPN-шифрование и не гарантирует анонимность или доступность сайтов.
 > **Not a VPN.** Z-Aura does not hide your IP, add VPN encryption or guarantee anonymity or connectivity.
 
-## Z-Aura 0.4.0 · новый релиз / what's new
+## Z-Aura 0.4.1 · что нового / what's new
+
+[Скачать / Download Z-Aura.exe](https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.1/Z-Aura.exe) · [Релиз / Release & SHA-256](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1) · [Настройки / Settings](docs/SETTINGS.md)
+
+| Изменение | Что исправили | English |
+| :--- | :--- | :--- |
+| Анимации · Motion | При быстром переходе между страницами и вкладками движение продолжается с текущей позиции. Скрытые вкладки настроек и фоновой работы загружаются при первом открытии. | Rapid page and tab changes preserve the current position and opacity. Hidden settings and background service tabs load on demand. |
+| Фон · Background | Все 12 палитр меняют фон сразу в светлом и тёмном режимах. 16 акцентов настраиваются отдельно. | All 12 palettes update the background immediately in light and dark modes. The 16 accent colors are independent. |
+| Обновления · Updates | Исправлены метаданные EXE для перехода с 0.3.3 сразу на 0.4.1. Проверка SHA-256 сохранена. | The native EXE metadata supports updating directly from 0.3.3. SHA-256 checks remain enabled. |
+| Discord | Для кнопок «Telegram-канал» и «Мои настройки» не нужно привязывать аккаунт к Z-Aura. Задайте ссылку в **Настройки → Discord → Мой Alt**. По умолчанию открывается [инструкция](docs/SETTINGS.md). В режиме стримера остаётся только Telegram. | **Telegram channel** and **My settings** do not require linking your account to Z-Aura. Set **My Alt** under **Settings → Discord** or leave it empty for the [guide](docs/SETTINGS.md). Streamer Mode shows only Telegram. |
+| Трей и таблицы · Tray and tables | Убрали повторный показ окна при восстановлении, лишние чтения файлов в «Списках» и анимации у галочек в таблицах. | Window restore skips a redundant call. Lists skip unrelated file previews. Read-only table checkmarks no longer run interactive animations. |
+
+> **Переход с опубликованной 0.4.0** требует разовой ручной замены. Выберите **Выход** в трее, скачайте и проверьте новый файл, замените только `Z-Aura.exe` в прежней папке. Сохраните `portable.flag` и `data`, если они есть.
+>
+> **Upgrading from the published 0.4.0 build** requires a one-time manual replacement. Exit from the tray, download and verify the new file, then replace only `Z-Aura.exe` in the same folder. Keep `portable.flag` and `data` if present.
+
+Discord может скрывать кнопки в вашем собственном профиле. Проверьте их с другого аккаунта. / Discord may hide buttons on your own profile. Check from a second account.
+
+## Z-Aura 0.4.0 · предыдущий релиз / previous release
 
 **Новый движок и профили.** Отдельный runtime **zapret2 / winws2** включает 24 профиля
 Flowseal 2.0.0 и работает рядом с сохранёнными 22 стратегиями `winws`; наборы ресурсов
@@ -61,14 +79,12 @@ detected games block incompatible WinDivert mode, with a separate ByeDPI SOCKS5 
 toggle; adapter rates are interface-wide. The hot-fix also polishes the Telegram button,
 tray logo, and live accent updates.
 
-**Проверки:** 82 Node-теста, 2 287 self-test assertions и 334 GUI smoke-проверки;
+**Проверки 0.4.0:** 82 Node-теста, 2 287 self-test assertions и 334 GUI smoke-проверки;
 158 скриншотов, записей FAILED нет. Это проверки с локальными фикстурами, не live-приёмка.
 Работа на чистой Windows, elevated WinDivert/TUN и служба, реальные Discord/Telegram,
 видео/voice, PUBG/BattlEye и доступность у конкретного провайдера требуют отдельных испытаний.
 
-**Статус:** [GitHub Release v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0)
-опубликован; [Z-Aura.exe](https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.0/Z-Aura.exe)
-и SHA-256 доступны на странице релиза. Этот репозиторий содержит публичные материалы,
+**Статус:** EXE и SHA-256 доступны в [GitHub Release v0.4.1](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1). Этот репозиторий содержит публичные материалы,
 но не исходный код приложения. Telegram-пост подготовлен, публикация в канале не выполнялась.
 Z-Aura — не VPN: не скрывает IP и не гарантирует анонимность или доступность сайтов.
 
@@ -116,7 +132,7 @@ Also: persistent RU/ENG, skippable tutorial, tray restore and optional mini over
 Discord profile in the lower sidebar, an offline local return page with a **Return to the app**
 button, and corrected navigation/log/settings layouts. Original 22 strategies remain intact.
 
-> **Текущий релиз / Current release:** [Z-Aura 0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0).
+> **Текущий релиз / Current release:** [Z-Aura 0.4.1](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1).
 > Живой OAuth, реальное видео, elevated driver/service и чистая Windows требуют отдельной
 > проверки. `Proxy: On` означает готовый локальный слушатель, не гарантированное подключение к Telegram.
 
@@ -183,6 +199,8 @@ the details and recipient. Z-Aura never asks for your CVV, PIN or verification c
 
 ### Обновления приложения
 
+С 0.3.3 можно перейти сразу на 0.4.1. Опубликованная 0.4.0 отклоняет собственный EXE перед установкой. Для неё воспользуйтесь [инструкцией по ручной замене](docs/UPDATE-0.4.1.md).
+
 Откройте **Настройки → О проекте → Обновления Z-Aura**. Автопроверка включена по умолчанию
 и отключается здесь же; автозагрузка включается отдельно. GitHub получает обычные данные
 соединения (включая IP) и версию приложения в User-Agent — не профиль Discord, настройки или журналы.
@@ -199,7 +217,7 @@ SHA-256 из GitHub проверяет целостность, но не зам�
 
 ### Скачать и начать
 
-1. Откройте [GitHub Release v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0), скачайте `Z-Aura.exe` и проверьте SHA-256 именно скачанного файла.
+1. Откройте [GitHub Release v0.4.1](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1), скачайте `Z-Aura.exe` и проверьте SHA-256 именно скачанного файла.
 2. Поместите EXE в папку с разрешённой записью. Установщик и отдельные .NET/Python не нужны — зависимости встроены.
 3. Запустите Z-Aura. Production-сборка запрашивает права администратора при запуске: они нужны для движка/службы.
 4. Выберите стратегию и нажмите **«Запустить профиль»**. Если доступа нет, попробуйте другой ALT и посмотрите журнал.
@@ -252,7 +270,7 @@ Public Bot не относится к этому входу. Живой вход
 <a id="en"></a>
 ## English
 
-**Z-Aura 0.4.0** is the published hot-fix release for a native Windows interface to
+**Z-Aura 0.4.1** is a native Windows interface to
 Flowseal's legacy zapret runtime and separate zapret2/winws2 runtime. It retains 22
 legacy strategies and adds 24 zapret2 strategies, 12 themes and 16 accent colors.
 Windows readiness diagnostics, FAQ and compact subtabs are included.
@@ -266,7 +284,7 @@ source code; the Telegram announcement is prepared but has not been posted.
 
 ### Getting started
 
-1. Download `Z-Aura.exe` from [GitHub Release v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0) and verify its exact SHA-256.
+1. Download `Z-Aura.exe` from [GitHub Release v0.4.1](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1) and verify its exact SHA-256. For 0.4.0, follow the [one-time replacement steps](docs/UPDATE-0.4.1.md).
 2. Put the EXE in a writable folder. No installer, separately installed .NET/Python, WebView2 or NSSM is required.
 3. Launch it and accept the production build's administrator prompt if you trust the source.
 4. Select a strategy and click **Start profile**; try another ALT and check logs if needed.
@@ -324,11 +342,11 @@ acceptance still need review.
 исходный код приложения здесь намеренно не размещён. Исполняемый файл распространяется отдельно
 как asset GitHub Release, а не коммитится в Git.
 
-- [Скачать Z-Aura.exe · v0.4.0](https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.0/Z-Aura.exe)
-- [GitHub Release v0.4.0 и SHA-256](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.0)
-- [Начало работы · 0.4.0](docs/START-HERE-0.4.0.txt)
-- [Release notes · hot-fix](docs/UPDATE-0.4.0-HOTFIX.md)
-- [Черновик Telegram-поста](docs/TELEGRAM-POST-0.4.0-HOTFIX.txt)
+- [Скачать Z-Aura.exe · v0.4.1](https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.1/Z-Aura.exe)
+- [GitHub Release v0.4.1 и SHA-256](https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1)
+- [Настройки / Settings](docs/SETTINGS.md)
+- [Release notes · 0.4.1](docs/UPDATE-0.4.1.md)
+- [Черновик Telegram-поста](docs/TELEGRAM-POST-0.4.1.txt)
 - [Содержимое репозитория](REPOSITORY-CONTENTS.md)
 
 ## Авторы и лицензии / Credits and licensing
@@ -348,5 +366,5 @@ Keep their licenses/notices and comply with applicable corresponding-source obli
 
 The existing public [Terms](https://dopebeanie.github.io/z-aura-confidentiality-policy/terms.html)
 and [Privacy](https://dopebeanie.github.io/z-aura-confidentiality-policy/privacy.html) pages
-describe an earlier revision and have not been redeployed for 0.4.0. See [NOTICE.md](NOTICE.md)
+describe an earlier revision and have not been redeployed for 0.4.1. See [NOTICE.md](NOTICE.md)
 for third-party components, notices and applicable redistribution/source obligations.
