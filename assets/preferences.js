@@ -5,6 +5,13 @@
   var theme = query.get('theme');
   try { if (theme !== 'light' && theme !== 'dark') theme = localStorage.getItem('zaura.theme'); } catch (_) { }
   var media = matchMedia('(prefers-color-scheme: dark)');
+  function applyImageTheme(value) {
+    document.querySelectorAll('[data-theme-image]').forEach(function (image) {
+      if (!image.dataset.lightSrc) image.dataset.lightSrc = image.getAttribute('src') || '';
+      var source = value === 'dark' ? image.getAttribute('data-dark-src') : image.dataset.lightSrc;
+      if (source) image.setAttribute('src', source);
+    });
+  }
   function apply(value) {
     root.dataset.theme = value;
     document.querySelectorAll('[data-theme-switch]').forEach(function (control) { control.value = value; });
@@ -14,6 +21,7 @@
       control.tabIndex = selected ? 0 : -1;
       control.disabled = false;
     });
+    applyImageTheme(value);
   }
   function choose(value) {
     if (value !== 'light' && value !== 'dark') return;
