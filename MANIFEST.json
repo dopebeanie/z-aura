@@ -1,35 +1,26 @@
 {
   "product": "Z-Aura",
-  "version": "0.4.1",
-  "release": "patch",
+  "version": "0.4.5",
+  "tag": "v0.4.5",
+  "release": "stable",
   "sourceCodeIncluded": false,
-  "repositoryContents": [
-    "README.md",
-    "LICENSE",
-    "NOTICE.md",
-    "docs/",
-    "website/",
-    "Z-Aura-GitHub/",
-    "assets/",
-    "checksums"
-  ],
-  "excludes": [
-    "Z-Aura application source code",
-    "desktop source tree",
-    "React/Tauri source",
-    "build caches",
-    "toolchains",
-    "user data"
-  ],
   "executable": {
     "file": "Z-Aura.exe",
-    "sha256": "4866ea6714ae209dde5106b59abea5c4869484c77457fb726e68faa2b8fce7c0",
-    "download": "https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.1/Z-Aura.exe"
+    "bytes": 133479936,
+    "sha256": "55df035e5ff6fcc6af1ae3884979c3cc8da4a2272daa23530082eb1de460cd53",
+    "fileVersion": "0.4.5.0",
+    "requiresAdministrator": true,
+    "publisherSigned": false,
+    "download": "https://github.com/dopebeanie/Z-Aura/releases/download/v0.4.5/Z-Aura.exe"
   },
   "checks": {
-    "node": "82 passed, 0 failed",
-    "selfTest": "2288 assertions passed",
-    "guiSmoke": "403 PASS records, 158 screenshots, no FAILED record",
-    "motionSmoke": "8 WPF scenarios, 6 continuity and completion checks passed"
+    "nodeAtBuild": 83,
+    "internalAssertions": 2488,
+    "guiChecks": 964,
+    "layoutCases": 336,
+    "firstSetupOutcomes": 6,
+    "motion": "6 passed on retry (first run: Sequence contains no elements)",
+    "upgrade": "Offline GitHub response and local EXE, self-validation, missing/incorrect digest rejection, 0.4.1 file swap and simulated restart rollback. No real elevated restart.",
+    "liveTesting": "Clean Windows, live system changes, voice, video and games not tested."
   }
 }

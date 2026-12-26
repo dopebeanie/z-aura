@@ -1,0 +1,98 @@
+Z-Aura 0.4.5 • Windows 10/11 x64 • RU / EN
+https://github.com/dopebeanie/Z-Aura/releases
+
+РУССКИЙ
+
+Первый запуск
+1. Выберите релиз v0.4.5. Скачайте Z-Aura.exe в папку с доступом на запись.
+   Сверьте SHA-256 по инструкции ниже. Если сумма отличается, не запускайте файл.
+   Устанавливать Python или .NET отдельно не нужно. Windows запросит права
+   администратора. У EXE нет цифровой подписи издателя.
+2. Нажмите «Какие адреса изменятся?». По умолчанию отмечены Discord, Telegram,
+   GitHub и Roblox. Их адреса могут устареть. Изменения файла hosts действуют
+   для всех программ Windows. Перед записью Z-Aura сделает копию рядом с hosts
+   и сохранит записи других программ. Снимите все галочки для пропуска записи.
+3. «Начать» запускает проверку, настройку сети Windows и подбор профиля.
+   Даже без галочек мастер может включить службу BFE и метки времени TCP.
+   Чтобы выбрать профиль самостоятельно, нажмите «Пропустить настройку»
+   или «Оставить мои настройки» после обновления.
+4. На «Главная → Подключение» проверьте состояние. Если подключение выключено,
+   выберите профиль и нажмите «Запустить профиль». Для Telegram есть отдельный
+   переключатель. Затем нажмите «Подключить Telegram» и подтвердите в приложении.
+
+Как проверить связь без изменения Windows
+Откройте «Помощь с подключением → Проверить подключение». Для Discord, Roblox,
+GitHub, Telegram и YouTube отдельно показаны сайт и дополнительный ресурс.
+Обложка ролика не подтверждает воспроизведение. Голос и вход в игру проверьте
+в самих приложениях. Для подсказок нажмите «Всё ещё не работает?».
+
+Как обновиться
+• С 0.4.1 или 0.3.3: Настройки → О проекте → Обновления Z-Aura.
+  Дождитесь проверки и подтвердите перезапуск.
+• С 0.4.0: нужна ручная замена. Сверьте SHA-256 нового файла, выберите «Выход»
+  в трее, сохраните копию старого EXE и замените только Z-Aura.exe в прежней
+  папке. Оставьте portable.flag и data на месте. Обычные данные находятся
+  в %APPDATA%\Z-Aura. Перед обновлением сохраните копию настроек.
+
+Как отменить изменения
+• Адреса: Помощь с подключением → Просмотреть или удалить адреса Z-Aura →
+  Отменить изменения Z-Aura. Просмотрите изменения, подтвердите удаление и
+  нажмите «Применить через Windows». Удаляется только неизменённый блок Z-Aura.
+• Настройки сети: Дополнительно → Подробности проверки → Windows.
+  Удерживайте «Откатить автоматическую настройку». Для восстановления состояния
+  службы может понадобиться перезагрузка. Не отключайте защиту Windows.
+• Версия приложения: выйдите через трей и верните прежний EXE из своей копии
+  или previous.exe из соседней папки .zaura-update-<GUID>, если она есть.
+  Назовите файл Z-Aura.exe. Возврат EXE сам по себе не отменяет изменения сети.
+
+ENGLISH
+
+First launch
+1. Choose release v0.4.5. Save Z-Aura.exe in a writable folder. Verify its
+   SHA-256 below. If the checksum differs, do not run the file. Python and .NET
+   are included. Windows will request administrator privileges. The EXE has no
+   publisher signature. Select ENG on the welcome screen for English.
+2. Select “Which addresses will change?”. Discord, Telegram, GitHub and Roblox
+   are checked by default. These addresses can become outdated. The hosts file
+   affects all Windows apps. Z-Aura backs it up beside the original and keeps
+   other apps’ entries. Clear all four boxes to skip writing to hosts.
+3. Start checks connectivity, adjusts Windows networking and tries profiles.
+   Even with all boxes cleared, setup may enable BFE and TCP timestamps.
+   To choose a profile yourself, select Skip setup or, after an upgrade,
+   Keep my settings.
+4. Open Home → Connection and check the status. If the connection is off,
+   choose a profile and click Start profile. Telegram has a separate switch.
+   Turn it on, select Connect Telegram and confirm in the Telegram app.
+
+Check without changing Windows settings
+Select Connection help → Check connection. Each row shows a website and one
+additional resource for Discord, Roblox, GitHub, Telegram and YouTube. A video
+thumbnail does not confirm playback. Test calls and games in their own apps.
+Select “Still not working?” for suggestions.
+
+Upgrade
+• From 0.4.1 or 0.3.3: Settings → About → Z-Aura updates. Wait for the check
+  to finish and confirm the restart.
+• From 0.4.0: replace the file manually. Verify the new EXE, choose Exit in
+  the tray, back up the old EXE and replace only Z-Aura.exe in its original
+  folder. Keep portable.flag and data in place. Default storage is under
+  %APPDATA%\Z-Aura. Back up your settings before upgrading.
+
+Undo changes
+• Addresses: Connection help → View or remove Z-Aura addresses → Undo Z-Aura
+  changes. Review the preview, confirm and select Apply through Windows.
+  This removes only the Z-Aura block if it has not been edited.
+• Network settings: More options → Detailed checks → Windows. Press and hold
+  Undo automatic setup. A reboot may be needed to restore the service state.
+  Keep Windows security protections enabled.
+• App version: exit from the tray. Restore your backup or use previous.exe in
+  the adjacent .zaura-update-<GUID> folder if present. Name the restored file
+  Z-Aura.exe. Replacing the EXE does not undo network changes.
+
+SHA-256 • PowerShell • в папке загрузки / in the download folder
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Z-Aura.exe
+
+55df035e5ff6fcc6af1ae3884979c3cc8da4a2272daa23530082eb1de460cd53
+
+Z-Aura не является VPN и не скрывает IP. / Z-Aura is not a VPN and does not hide your IP.
+https://github.com/dopebeanie/Z-Aura • https://t.me/zaurafork
