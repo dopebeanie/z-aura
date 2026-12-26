@@ -3,14 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Z-Aura 0.4.1 — a Windows interface for zapret and zapret2</title>
-<meta name="description" content="Download Z-Aura 0.4.1 for Windows 10/11 x64. Manage zapret and zapret2 profiles, customize themes and Discord buttons, and find upgrade instructions and the SHA-256 checksum.">
+<title>Z-Aura 0.4.5 — set up and check your connection on Windows</title>
+<meta name="description" content="Set up Z-Aura 0.4.5 on Windows 10/11 x64, check five services, choose a profile and manage hosts entries. Includes screenshots and upgrade instructions.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Manrope;src:url('assets/fonts/Manrope.ttf') format('truetype');font-style:normal;font-weight:200 800;font-display:swap}
 :root{
   color-scheme:light;
   --accent:#7C3AED;
@@ -120,7 +118,6 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-hei
 @media(max-width:1180px){
   .nav{grid-template-columns:minmax(0,1fr) auto auto}
   .nav-links{grid-column:1/-1;grid-row:2;flex-wrap:wrap;border-top:1px solid var(--stroke);padding-top:8px}
-  .hero{padding-top:220px}
 }
 
 /* ---------- Hero ---------- */
@@ -135,7 +132,7 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-hei
 }
 .hero .lead{font-size:clamp(16px,2vw,19px);line-height:1.7;color:var(--muted);max-width:640px;margin:0 auto}
 .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:38px}
-.hero-note{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-size:13.5px;color:var(--muted);
+.hero-note{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-size:13.5px;line-height:1.6;color:var(--muted);
   background:rgba(255,255,255,.5);border:1px solid var(--stroke);border-radius:999px;padding:9px 18px;
   -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .hero-note b{color:var(--accent-deep)}
@@ -176,8 +173,16 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-hei
 .step .code{font-size:12.5px;background:rgba(124,58,237,.10);color:var(--accent-deep);border-radius:8px;padding:2px 8px;font-family:'JetBrains Mono',Consolas,monospace}
 
 /* ---------- Скриншот приложения ---------- */
- .app-screenshot{max-width:1120px;margin:0 auto;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.screen-choices{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.screen-choices[hidden],.app-screenshot[hidden]{display:none}
+.screen-choices button{font:inherit;font-size:14px;font-weight:700;min-height:44px;cursor:pointer;color:var(--text);background:var(--glass);border:1px solid var(--stroke);padding:10px 18px;border-radius:14px}
+.screen-choices button[aria-pressed="true"]{background:var(--accent-deep);color:var(--glass-modal);border-color:var(--accent-deep)}
+.screen-choices button:hover{box-shadow:var(--shadow)}
+.app-screenshot{max-width:1120px;margin:0 auto 18px;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.app-screenshot a{display:block;cursor:zoom-in}
+.app-screenshot a:focus-visible{outline-offset:-5px}
 .app-screenshot img{display:block;width:100%;height:auto}
+.app-screenshot figcaption{padding:14px 22px 18px;line-height:1.6;font-size:14px;color:var(--text)}
 .ui-features{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
 .chip{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:600;color:var(--text);
   background:var(--glass);border:1px solid var(--stroke);border-radius:999px;padding:10px 18px;
@@ -186,7 +191,8 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-hei
 .chip .icon{width:16px;height:16px;color:var(--accent)}
 
 /* ---------- Приватность ---------- */
-.priv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.priv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.priv .card>div,.donate-panel>div,.dl,.step,.card{min-width:0;overflow-wrap:anywhere}
 .priv .card{display:flex;gap:18px;align-items:flex-start;padding:24px}
 .priv .ico{margin-bottom:0;flex:none}
 .priv h3{font-size:16px}
@@ -204,6 +210,7 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-hei
 .dl-meta{position:relative;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-top:30px;font-size:13.5px;color:var(--muted)}
 .dl-meta span{display:inline-flex;align-items:center;gap:8px}
 .dl-meta .icon{width:16px;height:16px;color:var(--accent)}
+.checksum{display:block;max-width:max-content;margin:18px auto 0;border-radius:10px;background:var(--glass);border:1px solid var(--stroke);padding:12px 16px;font:14px/1.6 Consolas,monospace;overflow-wrap:anywhere;user-select:all}
 
 /* ---------- Footer ---------- */
 footer{padding:56px 0 44px;border-top:1px solid rgba(124,58,237,.14)}
@@ -229,7 +236,8 @@ footer{padding:56px 0 44px;border-top:1px solid rgba(124,58,237,.14)}
 @media(max-width:800px){.donate-panel{grid-template-columns:1fr;gap:24px}.donate-card .card-number{font-size:clamp(17px,4.5vw,27px)}}
 
 /* ---------- Reveal-анимации ---------- */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--spring)}
+.reveal{transition:opacity .7s var(--ease),transform .7s var(--spring)}
+html.motion-ready .reveal:not(.visible){opacity:0;transform:translateY(26px)}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
 /* ---------- Reduced motion ---------- */
@@ -238,6 +246,7 @@ html.reduce-motion .blob,html.reduce-motion .status-dot::before{animation:none}
 html.reduce-motion .reveal{transition:opacity .1s linear;transform:none}
 html.reduce-motion .btn,html.reduce-motion .card,html.reduce-motion .chip,html.reduce-motion .switch::after{transition-duration:.1s}
 
+@media (max-width:1180px){.hero{padding-top:215px}}
 @media (max-width:900px){
   section{padding:72px 0}
 }
@@ -247,10 +256,19 @@ html.reduce-motion .btn,html.reduce-motion .card,html.reduce-motion .chip,html.r
   .nav-links{gap:2px}
   .nav-links a{font-size:12px;padding:8px 9px}
   .nav .btn-nav{grid-column:1/-1;grid-row:3}
-  .hero{padding:260px 0 72px}
+  .hero{padding:265px 0 72px}
+  .hero-note{border-radius:16px;text-align:left}
+  .dl,.donate-panel{padding:28px 18px}
+  .donate-card{padding:22px 16px}
+  .donate-card .card-number{font-size:clamp(14px,4.3vw,25px);letter-spacing:.035em}
+  .dl-cta .btn,.hero-cta .btn{justify-content:center;padding:14px 18px;max-width:100%}
+  .screen-choices button{flex:1 1 auto;padding:10px 12px}
+  .priv .card{gap:12px;padding:18px}
+  .priv .path{overflow-wrap:anywhere}
   .hero-status{grid-template-columns:auto 1fr;padding:20px}
   .hero-status .mini-pill{display:none}
 }
+@media(max-width:380px){.wrap{padding:0 14px}.nav{padding:8px}.logo{font-size:16px;gap:6px}.logo-mark{width:30px;height:30px}.site-preferences{gap:4px}.nav-links a{padding:7px}.hero{padding-top:258px}.hero-status{gap:14px}.hero-status .status-dot{width:36px;height:36px}}
 html[data-theme="dark"]{color-scheme:dark;--text:#f3ecff;--muted:#c4b9d3;--accent:#b997ff;--accent-deep:#d0b3ff;--accent-soft:rgba(180,135,255,.16);--glass:rgba(40,33,49,.82);--glass-strong:rgba(48,39,59,.95);--glass-modal:#30273b;--stroke:rgba(205,176,239,.24);--shadow:0 8px 32px #0003;--shadow-lg:0 24px 64px #0005}
 html[data-theme="dark"] body{background:linear-gradient(160deg,#1c1825,#281e36 55%,#241b30)}
 html[data-theme="dark"] .hero h1 .grad{background-image:linear-gradient(120deg,#b997ff,#dfcaff,#c5a2ff)}
@@ -309,9 +327,9 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         </button>
       </div>
     </div>
-    <a class="btn btn-primary btn-nav" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" title="Download Z-Aura.exe from the latest published GitHub release">
+    <a class="btn btn-primary btn-nav" href="https://github.com/dopebeanie/z-aura/releases/download/v0.4.5/Z-Aura.exe" title="Download Z-Aura 0.4.5 for Windows x64">
       <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
-      Download
+      Download Z-Aura
     </a>
   </nav>
 </div>
@@ -321,24 +339,24 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <span class="eyebrow reveal">
       <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m6.08 9.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83l-3.5-1.59"/></svg>
-      Z-Aura 0.4.1 · stable release
+      Z-Aura 0.4.5 · Windows 10/11 x64
     </span>
-    <h1 class="reveal">Full control over <span class="grad">zapret</span> — without a single batch script</h1>
+    <h1 class="reveal">Set up your connection <span class="grad">on first launch</span></h1>
     <p class="lead reveal">
-      Choose zapret and zapret2 profiles, edit lists and monitor the engine in one window. A single EXE includes everything you need to get started on Windows 10/11 x64.
+      Z-Aura checks five services and tries to find a working profile. To pick one yourself, skip setup and open the Connection tab on Home.
     </p>
     <div class="hero-cta reveal">
-      <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" title="Download Z-Aura.exe from the latest published GitHub release">
+      <a class="btn btn-primary" href="https://github.com/dopebeanie/z-aura/releases/download/v0.4.5/Z-Aura.exe">
         <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
         Download Z-Aura
       </a>
-      <a class="btn btn-glass" href="#download">Upgrading from 0.4.0</a>
-      <a class="btn btn-glass" href="https://t.me/zaurafork" target="_blank" rel="noopener noreferrer">Telegram · @zaurafork</a>
+      <a class="btn btn-glass" href="#interface">Explore the app</a>
+      <a class="btn btn-glass" href="#download">How to upgrade</a>
     </div>
     <div class="reveal">
       <span class="hero-note">
         <svg class="icon" style="width:16px;height:16px;color:var(--accent)" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
-        This is <b>not a VPN</b>: no IP hiding or added encryption — DPI handling only
+        <span>Z-Aura is not a VPN. Your IP address stays visible.</span>
       </span>
     </div>
 
@@ -347,8 +365,8 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
       </span>
       <div>
-        <div class="st-title">What’s new in Z-Aura 0.4.1</div>
-        <div class="st-sub">Transitions, palettes, updates and Discord buttons · <a class="text-link" href="https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1">Full release notes</a></div>
+        <div class="st-title">Check your connection without changing Windows settings</div>
+        <div class="st-sub">Connection help → Check connection · <a class="text-link" href="#how">First launch</a></div>
       </div>
       <span class="mini-pill">RU / ENG</span>
     </div>
@@ -360,15 +378,24 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Features</span>
-      <h2 style="margin-top:18px">From choosing a profile to customizing Discord</h2>
-      <p>Z-Aura 0.4.1 fixes update validation and brings back both Discord buttons. Palettes apply instantly, and animations continue from their current position when you switch tabs quickly.</p>
+      <h2 style="margin-top:18px">What’s new in Z-Aura 0.4.5</h2>
+      <p>Choose a profile on Home. If a site opens but an image fails to load, Connection help shows both results side by side.</p>
     </div>
     <div class="grid">
       <div class="card glass reveal">
-        <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></span>
-        <h3>Z-Aura updates</h3>
-        <p>Version 0.4.1 fixes the EXE metadata and keeps SHA-256 verification. You can upgrade directly from 0.3.3 in the app. Version 0.4.0 requires a one-time manual file replacement.</p>
-        <a class="tag text-link" href="#download">How to upgrade</a>
+        <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+        <h3>Five services, ten checks</h3>
+        <p>For Discord, Roblox, GitHub, Telegram and YouTube, Z-Aura checks the website and one additional resource. The YouTube check loads a thumbnail. You’ll need to test playback separately.</p>
+      </div>
+      <div class="card glass reveal">
+        <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v10H3zM9 20v-7h6v7"/></svg></span>
+        <h3>Four tabs on Home</h3>
+        <p>Connection, Modes and games, YouTube and Background operation. Select Home again to return to the profile picker and Telegram switch.</p>
+      </div>
+      <div class="card glass reveal">
+        <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3L4 6v5c0 5 4 8 8 10 4-2 8-5 8-10V6zM8 12l3 3 5-6"/></svg></span>
+        <h3>Addresses in the hosts file</h3>
+        <p>Z-Aura creates a backup before writing and preserves other apps’ entries. You can remove the Z-Aura block in Connection help if it hasn’t been edited.</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="m3 11 18-8-4 18-6-6-4 3 1-5Z"/></svg></span>
@@ -382,9 +409,8 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg></span>
-        <h3>22 winws profiles + 24 zapret2</h3>
-        <p>Legacy winws and zapret2/winws2 ship separately. Strategy syntax is not translated between engines; existing profiles are retained.</p>
-        <span class="tag">separate runtimes</span>
+        <h3>46 built-in profiles</h3>
+        <p>Standard offers 22 zapret profiles and Updated offers 24 zapret2 profiles. The mode follows your profile selection.</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>
@@ -398,8 +424,8 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m6.08 9.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83l-3.5-1.59"/><path d="m6.08 15.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83l-3.5-1.59"/></svg></span>
-        <h3>Fake-payload library</h3>
-        <p>All fake files in one place. Choose a payload and bind it to a strategy without juggling files.</p>
+        <h3>Profile files</h3>
+        <p>Open More options to inspect the files your profile uses, edit lists or read the log.</p>
       </div>
       <div class="card glass reveal">
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4"/><path d="M14 12h.01"/><path d="M17.5 12h.01"/></svg></span>
@@ -425,24 +451,24 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">How it works</span>
-      <h2 style="margin-top:18px">Three steps to start</h2>
-      <p>Z-Aura manages separate winws and winws2 packages, builds arguments for the selected profile and keeps engine settings separate.</p>
+      <h2 style="margin-top:18px">First launch</h2>
+      <p>Automatic setup can change Windows network settings. Choose Skip setup to go straight to Home, or Keep my settings after an upgrade.</p>
     </div>
     <div class="steps">
       <div class="step glass reveal">
         <div class="num">01</div>
-        <h3>Download one EXE</h3>
-        <p>Save Z-Aura.exe in its own folder and run it. The required .NET components are included.</p>
+        <h3>Check the file</h3>
+        <p>Compare the SHA-256 with the release you chose. Run Z-Aura.exe from a writable folder. Windows will request administrator privileges. The EXE includes .NET and Python.</p>
       </div>
       <div class="step glass reveal">
         <div class="num">02</div>
-        <h3>Choose a profile</h3>
-        <p>WPF checks bundled-resource integrity and the driver signature before applicable launches. This is not a clean-Windows test or proof of compatibility for a particular driver.</p>
+        <h3>Review the addresses</h3>
+        <p>Discord, Telegram, GitHub and Roblox are selected by default. Select “Which addresses will change?” to preview them. The hosts file affects all Windows apps. Clear all four boxes to skip writing to it.</p>
       </div>
       <div class="step glass reveal">
         <div class="num">03</div>
-        <h3>Click Start</h3>
-        <p>The user chooses whether to start an engine. A separate Windows service is available for background operation; system changes require consent and were not tested on a clean system.</p>
+        <h3>Select Start</h3>
+        <p>Z-Aura checks the sites and tries to start a suitable profile. Setup takes you to Home → Connection. Results and tips remain in Connection help until the next check or until you exit.</p>
       </div>
     </div>
   </div>
@@ -453,13 +479,25 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Interface</span>
-      <h2 style="margin-top:18px">Glass, not a standard Windows frame</h2>
-      <p>Pages keep their position and opacity during rapid navigation, and buttons retain their scale. The tray menu animates from the first frame. Restoring the window no longer triggers a second request to show it.</p>
-      <p>Hidden settings and background service tabs load when you first open them. Gradients take less work to draw, read-only checkmarks no longer animate, and Lists skips unnecessary file reads.</p>
+      <h2 style="margin-top:18px">Inside Z-Aura</h2>
+      <p>Choose a screen and click the screenshot to view it at full size. These screenshots show Z-Aura 0.4.5 with sample data.</p>
     </div>
-
-    <figure class="app-screenshot glass reveal">
-      <img src="assets/screenshots/main-window-en-light.png" data-dark-src="assets/screenshots/main-window-en-dark.png" data-theme-image alt="Screenshot of the Z-Aura 0.4.0 main window" width="1320" height="890" loading="lazy" decoding="async">
+    <div class="screen-choices" hidden role="group" aria-label="Z-Aura screens">
+      <button type="button" aria-controls="screen-first" aria-pressed="false">First launch</button>
+      <button type="button" aria-controls="screen-home" aria-pressed="true">Home</button>
+      <button type="button" aria-controls="screen-help" aria-pressed="false">Connection help</button>
+    </div>
+    <figure class="app-screenshot glass" id="screen-first">
+      <img src="assets/screenshots/first-run-en-light.png" data-dark-src="assets/screenshots/first-run-en-dark.png" data-theme-image alt="Z-Aura 0.4.5 first launch: four groups of hosts entries to choose from" width="1320" height="890" loading="lazy" decoding="async">
+      <figcaption>Preview the addresses, clear any checkboxes or skip setup altogether.</figcaption>
+    </figure>
+    <figure class="app-screenshot glass" id="screen-home">
+      <img src="assets/screenshots/main-window-en-light.png" data-dark-src="assets/screenshots/main-window-en-dark.png" data-theme-image alt="Z-Aura 0.4.5 Home: profile picker and separate Telegram connection" width="1320" height="890" loading="lazy" decoding="async">
+      <figcaption>Discord, Telegram channel, Donate, Control Panel and Search stay at the bottom of the sidebar even when More options is collapsed.</figcaption>
+    </figure>
+    <figure class="app-screenshot glass" id="screen-help">
+      <img src="assets/screenshots/help-en-light.png" data-dark-src="assets/screenshots/help-en-dark.png" data-theme-image alt="Z-Aura 0.4.5 Connection help: results for five services" width="1320" height="890" loading="lazy" decoding="async">
+      <figcaption>In this example the Discord website responded, but its image failed to load. Select “Still not working?” to narrow down the problem.</figcaption>
     </figure>
 
     <div class="ui-features">
@@ -500,7 +538,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
         <span class="ico"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
         <div>
           <h3>Verifiable build</h3>
-          <p>Compare the SHA-256 checksum of the downloaded EXE with the one in the <a class="text-link" href="https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1">0.4.1 release</a>. The publisher distributes the file unsigned.</p>
+          <p>Compare the SHA-256 checksum of the downloaded EXE with the one in the <a class="text-link" href="https://github.com/dopebeanie/z-aura/releases/tag/v0.4.5">0.4.5 release</a>. The publisher distributes the file unsigned.</p>
         </div>
       </div>
     </div>
@@ -511,21 +549,23 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
 <section id="download">
   <div class="wrap">
     <div class="dl reveal">
-      <h2>Download Z-Aura 0.4.1</h2>
+      <h2>How to upgrade to 0.4.5</h2>
+      <p class="lead">Version 0.4.5 was released on December 26, 2026. Before replacing the EXE manually, verify the new file against the SHA-256 below and keep a copy of the old EXE.</p>
+      <p class="lead"><strong>From 0.4.1 or 0.3.3</strong> upgrade directly via Settings → About → Z-Aura updates.</p>
       <p class="lead"><strong>From 0.4.0</strong> you’ll need to replace the EXE manually once. Choose Exit from the tray menu and replace only <b>Z-Aura.exe</b> in the original folder. Keep <b>portable.flag</b> and the folder named <b>data</b> if present. Start the app again.</p>
-      <p class="lead"><strong>From 0.3.3</strong> upgrade directly via Settings → About → Z-Aura updates.</p>
+      <code class="checksum" dir="ltr">55df035e5ff6fcc6af1ae3884979c3cc8da4a2272daa23530082eb1de460cd53</code>
       <div class="dl-cta">
-        <a class="btn btn-primary" href="https://github.com/dopebeanie/Z-Aura/releases/latest/download/Z-Aura.exe" id="dl-link" title="Download Z-Aura.exe from the latest published GitHub release">
+        <a class="btn btn-primary" href="https://github.com/dopebeanie/z-aura/releases/download/v0.4.5/Z-Aura.exe" id="dl-link">
           <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
-          Download Z-Aura.exe
+          Download Z-Aura
         </a>
-        <a class="btn btn-glass" href="https://github.com/dopebeanie/Z-Aura#readme" id="docs-link">Documentation</a>
+        <a class="btn btn-glass" href="https://github.com/dopebeanie/z-aura/releases/download/v0.4.5/START-HERE.txt" id="docs-link">Quick guide RU / EN</a>
         <a class="btn btn-glass" href="https://t.me/zaurafork" target="_blank" rel="noopener noreferrer">Telegram news</a>
       </div>
       <div class="dl-meta">
         <span><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m9 12 2 2 4-4"/></svg>Windows 10/11 · x64</span>
         <span><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m9 12 2 2 4-4"/></svg>No dependency installation</span>
-        <span><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m9 12 2 2 4-4"/></svg><a class="text-link" href="https://github.com/dopebeanie/Z-Aura/releases/tag/v0.4.1">Release notes and SHA-256</a></span>
+        <span><a class="text-link" href="https://github.com/dopebeanie/z-aura/releases/tag/v0.4.5">Release notes and SHA-256</a></span>
       </div>
     </div>
   </div>
@@ -562,7 +602,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       <nav class="foot-links" aria-label="More links">
         <a href="https://github.com/dopebeanie/Z-Aura" id="gh-link">GitHub</a>
         <a href="https://github.com/dopebeanie/Z-Aura/releases" id="rel-link">Releases</a>
-        <a href="https://github.com/dopebeanie/Z-Aura/releases" id="changelog-link">Changelog</a>
+        <a href="https://github.com/dopebeanie/z-aura#changelog" id="changelog-link">Changelog</a>
         <a href="#donate">Donate</a>
         <a href="https://t.me/zaurafork" target="_blank" rel="noopener noreferrer">Telegram · @zaurafork</a>
         <a href="https://github.com/Flowseal/zapret-discord-youtube" rel="noopener">Upstream</a>
@@ -575,13 +615,33 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
       </div>
     </div>
     <p class="copy">© 2026 Z-Aura. Independent interface; the zapret-discord-youtube packet engine belongs to its authors.</p>
-    <p class="copy">Your theme choice is stored only in this site's localStorage. No analytics added. An external font loads from Google Fonts; hosting and external sites receive normal connection data.</p>
+    <p class="copy">This site saves your theme in the browser and serves the Manrope font locally. There are no analytics. The host and sites you visit via external links receive normal connection data.</p>
   </div>
 </footer>
 
 <script src="assets/preferences.js"></script>
 <script>
 (function(){
+  var screens=document.querySelector('.screen-choices');
+  var choices=Array.from(screens.querySelectorAll('button'));
+  function selectScreen(button){
+    choices.forEach(function(choice){
+      var current=choice===button;
+      choice.setAttribute('aria-pressed',String(current));
+      document.getElementById(choice.getAttribute('aria-controls')).hidden=!current;
+    });
+  }
+  choices.forEach(function(button){
+    button.addEventListener('click',function(){selectScreen(button)});
+    var image=document.getElementById(button.getAttribute('aria-controls')).querySelector('img');
+    var link=document.createElement('a');
+    link.href=image.src;
+    link.target='_blank';link.rel='noopener';
+    image.before(link);link.appendChild(image);
+    new MutationObserver(function(){link.href=image.src}).observe(image,{attributes:true,attributeFilter:['src']});
+  });
+  selectScreen(screens.querySelector('[aria-pressed="true"]'));
+  screens.hidden=false;
   var copyDonation = document.getElementById('copy-donation');
   copyDonation.addEventListener('click', async function(){
     var status = document.getElementById('donation-status');
@@ -597,6 +657,7 @@ html.reduce-motion .theme-picker button,html.reduce-motion .site-preferences a{t
   // Stagger-появление блоков
   var reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion-ready');
     var groups = new Map();
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
